@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | RR DURBAR - Cinematic Royal Dining</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<style>
+    body {
+      background-color: #131313;
+      color: #FFFFF0;
+      overflow-x: hidden;
+    }
+    .masonry-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      grid-auto-rows: 200px;
+      gap: 24px;
+    }
+    .masonry-item {
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .masonry-item.tall { grid-row: span 2; }
+    .masonry-item.wide { grid-column: span 2; }
+    .masonry-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+    }
+    .masonry-item:hover img {
+      transform: scale(1.08);
+    }
+    .gallery-overlay {
+      background: linear-gradient(to top, rgba(74, 14, 14, 0.8) 0%, transparent 60%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+    .masonry-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+    .lightbox {
+      backdrop-filter: blur(12px);
+      background-color: rgba(19, 19, 19, 0.95);
+    }
+    /* Hide scrollbar for gallery wrap */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+    <link href="output.css" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Navigation -->
+<nav class="bg-charcoal/80 backdrop-blur-md dark:bg-charcoal/80 docked full-width top-0 sticky z-50 shadow-[0_4px_24px_rgba(212,175,55,0.15)]">
+<div class="flex justify-between items-center px-margin-desktop py-unit-2 w-full max-w-container-max mx-auto">
+<div class="font-display-md text-display-md text-royal-gold tracking-tighter">RR DURBAR</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-royal-gold border-b border-royal-gold pb-1 hover:opacity-100 transition-all duration-300" href="index.html">Home</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="menu.html">Menu</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="private-dining.html">Dining</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="catering.html">Catering</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="hidden md:block bg-royal-gold text-charcoal px-gutter py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95">
+        Reserve a Table
+      </button>
+
+<button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden text-royal-gold focus:outline-none flex items-center justify-center p-2">
+    <span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+
+</div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-charcoal/95 backdrop-blur-md fixed top-[72px] left-0 w-full flex flex-col items-center py-8 gap-6 border-t border-royal-gold/20 shadow-xl z-40 h-[calc(100vh-72px)] overflow-y-auto">
+    <a href="index.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Home</a>
+    <a href="menu.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Menu</a>
+    <a href="gallery.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Gallery</a>
+    <a href="private-dining.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Dining</a>
+    <a href="catering.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Catering</a>
+    <a href="our-story.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Our Story</a>
+    <a href="#" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Contact</a>
+    <button class="bg-royal-gold text-charcoal px-8 py-3 mt-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95 w-10/12 max-w-sm rounded-sm">
+        Reserve a Table
+    </button>
+</div>
+<main class="min-h-screen">
+<!-- Hero Section / Title -->
+<section class="pt-24 pb-12 px-margin-desktop max-w-container-max mx-auto text-center">
+<div class="inline-block px-4 py-1 mb-4 border border-royal-gold/30">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.3em] text-royal-gold">The Visual Legacy</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-ivory mb-6">Curated Moments</h1>
+<p class="max-w-2xl mx-auto font-body-lg text-body-lg text-ivory/60">
+        A journey through the sights, textures, and heritage of RR Durbar. From the delicate assembly of our signature appetizers to the grand architecture of our royal dining halls.
+      </p>
+</section>
+<!-- Filter Tabs -->
+<section class="sticky top-20 z-40 bg-surface/95 backdrop-blur-sm border-b border-royal-gold/10 py-6 mb-12">
+<div class="flex justify-center items-center gap-12 px-margin-desktop max-w-container-max mx-auto overflow-x-auto no-scrollbar">
+<button class="font-label-lg text-label-lg uppercase tracking-widest text-royal-gold border-b-2 border-royal-gold transition-colors filter-btn active" data-filter="all">All</button>
+<button class="font-label-lg text-label-lg uppercase tracking-widest text-ivory/60 hover:text-royal-gold transition-colors filter-btn" data-filter="food">Food</button>
+<button class="font-label-lg text-label-lg uppercase tracking-widest text-ivory/60 hover:text-royal-gold transition-colors filter-btn" data-filter="interior">Interior</button>
+<button class="font-label-lg text-label-lg uppercase tracking-widest text-ivory/60 hover:text-royal-gold transition-colors filter-btn" data-filter="events">Events</button>
+</div>
+</section>
+<!-- Gallery Grid -->
+<section class="px-margin-desktop max-w-container-max mx-auto mb-section-gap">
+<div class="masonry-grid" id="gallery-grid">
+<!-- Food Items -->
+<div class="masonry-item tall group" data-category="food" onclick="openLightbox('https://lh3.googleusercontent.com/aida/AP1WRLsupq2HnCeL7XxnRYTh9DTomaB2n2-9_F4dluFGYDgJfhqpoj1cjBknLJBt9kkZyYzhLMd5_K1nnCps_J_Pec_zw5knrjtH7ouYLPeyhjly2Gz-rUhyQXx3utLJSTBE7XWVP5DQ52T7EnIkEBhJpOQl-zGrAIcsbkY_o59yXek3swgcTL9uo5DYAfFMRFTXVxCFSEPwkERADmFH8aOIZQIxETPpg93zBO6ylmgIvYBSSrViCqLA7MqGNA')">
+<img alt="Signature Lamb Biryani" src="https://lh3.googleusercontent.com/aida/AP1WRLsupq2HnCeL7XxnRYTh9DTomaB2n2-9_F4dluFGYDgJfhqpoj1cjBknLJBt9kkZyYzhLMd5_K1nnCps_J_Pec_zw5knrjtH7ouYLPeyhjly2Gz-rUhyQXx3utLJSTBE7XWVP5DQ52T7EnIkEBhJpOQl-zGrAIcsbkY_o59yXek3swgcTL9uo5DYAfFMRFTXVxCFSEPwkERADmFH8aOIZQIxETPpg93zBO6ylmgIvYBSSrViCqLA7MqGNA"/>
+<div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-6">
+<span class="font-label-sm text-label-sm text-royal-gold uppercase tracking-widest mb-1">Mains</span>
+<h3 class="font-title-lg text-title-lg text-ivory">Royal Lamb Biryani</h3>
+</div>
+</div>
+<div class="masonry-item group" data-category="food" onclick="openLightbox('https://lh3.googleusercontent.com/aida/AP1WRLv0p9eXj-ATz0YXqwzglhR5v8nS7twXoWpM5QWWakAFRWfyeIZBwxNh09mH7YrQZtL0PDLxMWXUCRB7YMKSEirWc0N5VbtNNHDHLN60yQODjz8kdjJKNyFrcCNsRZZ04KMHbcyp-GzbevNcDtzD1IBVlmdLhd_WyHThiwKIgVFEJKitvuPuV8NRKoxW69MN5osGLxUcGWOtGwz1_fHCYfqbbd4s3r0XidZSXzDXOyaVPW3xAfj5Wbm5r68')">
+<img alt="Crispy Spring Rolls and Fries" src="https://lh3.googleusercontent.com/aida/AP1WRLv0p9eXj-ATz0YXqwzglhR5v8nS7twXoWpM5QWWakAFRWfyeIZBwxNh09mH7YrQZtL0PDLxMWXUCRB7YMKSEirWc0N5VbtNNHDHLN60yQODjz8kdjJKNyFrcCNsRZZ04KMHbcyp-GzbevNcDtzD1IBVlmdLhd_WyHThiwKIgVFEJKitvuPuV8NRKoxW69MN5osGLxUcGWOtGwz1_fHCYfqbbd4s3r0XidZSXzDXOyaVPW3xAfj5Wbm5r68"/>
+<div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-6">
+<span class="font-label-sm text-label-sm text-royal-gold uppercase tracking-widest mb-1">Appetizers</span>
+<h3 class="font-title-lg text-title-lg text-ivory">Durbar Crunch</h3>
+</div>
+</div>
+<div class="masonry-item wide group" data-category="interior" onclick="openLightbox('placeholder')">
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic wide shot of a grand, luxurious Indian restaurant interior with dark wooden accents, golden chandeliers, and velvet upholstery. The lighting is low and warm, creating an intimate, royal atmosphere. Elegant table settings with gold cutlery and ivory linens are visible in the foreground." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDHY8FrTDICkXw3h88EFGQUnhtGL33KLxSfnAdKEe0i0H1ABOTGfdoECFEt9Z2ixyU7tkVhHZks9g4p8SVoDAPVqBArvwj2a7sy67coeSxBh2CK91Tx-_fQglO_xSljDgqpupwrCPC2k_SvO1MO8Qmh-Ljo09j2hsB5ymRn9l8BujcpFgR8V9GVIvWo7qNFWdEEsQKu-4uaqemBuF4PoRBjPq1nUa0VJFhFMMQeEWnxtxTnhs10X89L')"></div>
+<div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-6">
+<span class="font-label-sm text-label-sm text-royal-gold uppercase tracking-widest mb-1">Ambience</span>
+<h3 class="font-title-lg text-title-lg text-ivory">The Main Durbar Hall</h3>
+</div>
+</div>
+<div class="masonry-item tall group" data-category="food" onclick="openLightbox('https://lh3.googleusercontent.com/aida/AP1WRLtVSJayM-Zmv4ZriuumLx2Js08InjnO3BK7ToVrZk5A2GWpS0V84cUEmQr9U_AdVx4aOHLKMWPWPWEnrly0QNuuP3DcFn7XmzULNzQ7fvVUFshR_WTlvjdrccUhaRkeBuv3KRGVdkK_9w4KuC3q-df6c9f8yhvIxnH1UMF4qydtk8Emq_Sh6sPgsrvw-ZoRk9tO138nO-tpPAnW2LVUM0u3r6U2tpWjsxADlYSBq3WXSY-ewPs1Vw_P8K0')">
+<img alt="Handcrafted Dumplings" src="https://lh3.googleusercontent.com/aida/AP1WRLtVSJayM-Zmv4ZriuumLx2Js08InjnO3BK7ToVrZk5A2GWpS0V84cUEmQr9U_AdVx4aOHLKMWPWPWEnrly0QNuuP3DcFn7XmzULNzQ7fvVUFshR_WTlvjdrccUhaRkeBuv3KRGVdkK_9w4KuC3q-df6c9f8yhvIxnH1UMF4qydtk8Emq_Sh6sPgsrvw-ZoRk9tO138nO-tpPAnW2LVUM0u3r6U2tpWjsxADlYSBq3WXSY-ewPs1Vw_P8K0"/>
+<div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-6">
+<span class="font-label-sm text-label-sm text-royal-gold uppercase tracking-widest mb-1">Dim Sum</span>
+<h3 class="font-title-lg text-title-lg text-ivory">Golden Pouches</h3>
+</div>
+</div>
+<div class="masonry-item group" data-category="events" onclick="openLightbox('placeholder')">
+<div class="w-full h-full bg-cover bg-center" data-alt="A festive, upscale outdoor event at dusk featuring string lights, traditional floral decorations, and people dressed in elegant formal wear enjoying dinner. The scene is shot with a shallow depth of field, focusing on a beautifully decorated centerpiece with the glowing restaurant exterior in the background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAyagdbtY8HjgrfvkM48O4OoqUrTnNfyEpCDKmZ97r9A8Kps9-1qG6CfJgBhsVFsd7nkuCw8GD0hNzFgswjOz5gyRIn5NM7wZLixmxukJzABzqFJkIutysPVOjstIPY88EtHZYLIgn-u3Q2bMggylme96aSP0Chk016ivtAb5k_6nbLW8-eXZm9FaI-jRE6xKo5VCt9g8Z1Vdh7kMj3J3dsbwduzKEKR4p4IdYnK2x6tjGeS4zIVbVz')"></div>
+<div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-6">
+<span class="font-label-sm text-label-sm text-royal-gold uppercase tracking-widest mb-1">Celebrations</span>
+<h3 class="font-title-lg text-title-lg text-ivory">Wedding Galas</h3>
+</div>
+</div>
+<div class="masonry-item wide group" data-category="food" onclick="openLightbox('https://lh3.googleusercontent.com/aida/AP1WRLu_HeBh39bmZnKE5dJTcG-ODc2Fczy_IIHHoy5Wbb-lxZq-blc91-B3PXWRjBh_foBOKmxvlwbbrE0aFL70fZ1fBH-_j_SZcEYZejrgZJxMDIRIc5QwwcFkfLMPc1ToU3OEjiO9Qzj6Ho6khYoUvP4TNnLE6kYpyC5lpj_pOf60cFgGaEAfDfQlAUtPdY59p4B4esll7xbgpo7yjYgVsJcnzopypQEGJRdpktmdPDOCC1kOhXw1_iturg')">
+<img alt="Basket of Golden Rolls" src="https://lh3.googleusercontent.com/aida/AP1WRLu_HeBh39bmZnKE5dJTcG-ODc2Fczy_IIHHoy5Wbb-lxZq-blc91-B3PXWRjBh_foBOKmxvlwbbrE0aFL70fZ1fBH-_j_SZcEYZejrgZJxMDIRIc5QwwcFkfLMPc1ToU3OEjiO9Qzj6Ho6khYoUvP4TNnLE6kYpyC5lpj_pOf60cFgGaEAfDfQlAUtPdY59p4B4esll7xbgpo7yjYgVsJcnzopypQEGJRdpktmdPDOCC1kOhXw1_iturg"/>
+<div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-6">
+<span class="font-label-sm text-label-sm text-royal-gold uppercase tracking-widest mb-1">Starters</span>
+<h3 class="font-title-lg text-title-lg text-ivory">Chef's Special Basket</h3>
+</div>
+</div>
+<div class="masonry-item group" data-category="interior" onclick="openLightbox('placeholder')">
+<div class="w-full h-full bg-cover bg-center" data-alt="Close-up detail of a dark marble bar top at RR Durbar with several colorful, artisanal cocktails garnished with fresh herbs and citrus. Behind the bar, a wall of premium spirits is illuminated by soft gold backlighting, reflecting off polished glassware and brass accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBQv1O5EcQ86EBnMoTNV9J_vaLO10Eba88QU74n7o18yo12Lu5b-Lb_mnhsMjHfc3iou1uCgkglmB8LR5bK8AEtUviYIgRNgn_GfFzRTRcGiF1VPSnDjtCt0xsC2lZ7PwGfWxGMsphZ7cbd6UBQJmDr9WLZR8idlQJzTzLgoaB57Dorb8dh6_SKMtAQ_imwlf8h3bCGckmpBYEJfCIKVtfxO9SnXrFnwjosAbknhKA23UgzKd6ecvgl')"></div>
+<div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-6">
+<span class="font-label-sm text-label-sm text-royal-gold uppercase tracking-widest mb-1">Cocktails</span>
+<h3 class="font-title-lg text-title-lg text-ivory">The Gilded Bar</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Cinematic Video Section -->
+<section class="bg-deep-maroon py-section-gap">
+<div class="px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div>
+<div class="inline-block px-4 py-1 mb-4 border border-royal-gold/30">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.3em] text-royal-gold">Motion Gallery</span>
+</div>
+<h2 class="font-display-md text-display-md text-ivory mb-8">Atmosphere in Motion</h2>
+<p class="font-body-lg text-body-lg text-ivory/80 mb-10">
+            Experience the sizzle of the kitchen, the delicate pouring of vintage spirits, and the choreographed service that defines our royal hospitality.
+          </p>
+<div class="flex gap-4">
+<button class="bg-royal-gold text-charcoal px-8 py-4 font-label-lg text-label-lg uppercase tracking-widest hover:brightness-110 flex items-center gap-2">
+<span class="material-symbols-outlined">play_arrow</span> Watch Film
+            </button>
+<button class="border border-ivory/30 text-ivory px-8 py-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-ivory/5">
+              View All Shorts
+            </button>
+</div>
+</div>
+<div class="relative group aspect-video overflow-hidden border border-royal-gold/20 shadow-2xl">
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic still from a restaurant tour video showing a chef in a pristine white uniform carefully plating a gourmet dish with tweezers. Soft smoke or steam rises elegantly from the food, captured in slow motion against a dark, dramatic kitchen background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBcUdEWhDTfzCYetub4pzydfTjj3lS6wTShhORMUZ6ynd84VsRd8l4ROXNqZvFhR6D2aHsyEaWFjlzAwVbYgsPWS7YU1xbVNpLmNIO5PNbiAjuo4L3dniHOuAtC_qwt3wiD-OWj-FdL6F3H8ZYxx9cLR8tgIo_4JRDHHTblkR-sCCZzJOEtiDjEu0-bN7lMclfNd3YEIwDfkTns-clJ7EuXSG65ccPzz42T5IYXzTlTaba0kFuiZT3d')"></div>
+<div class="absolute inset-0 flex items-center justify-center bg-charcoal/40 group-hover:bg-charcoal/20 transition-all cursor-pointer">
+<div class="w-20 h-20 rounded-full bg-royal-gold flex items-center justify-center text-charcoal shadow-lg">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Instagram Feed Concept -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto text-center">
+<h2 class="font-headline-lg text-headline-lg text-ivory mb-12">#RRDURBAR</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-2">
+<!-- Instagram Micro Tiles -->
+<div class="aspect-square bg-charcoal relative group overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A lifestyle photo of two people clinking glasses of champagne at a dimly lit restaurant table, focusing on the golden bubbles and the reflection of the candlelight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJmEp-CUFmUMTEBDgfOSwiX2IDQ3b-OwhlyFdM6MLUy73L6wXDpksCV6j0bw8BFwGLe6gpqqzrqP50wMvdToPpGMDlInKJXPXu5EJtSuxfsQhUr3DEPg-EP8sYe9V1QPeoOXGyirWnXVuPGejUTCKCoD1H03emT18GUq4MA_68Eejfz-xdv60NrfMn7AVClQ_D3Nz1AobkohATuIv0qkWlnCB3EwMUNsDKALc-TDClBFrkm64wSn7b"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+<span class="material-symbols-outlined text-ivory">favorite</span>
+</div>
+</div>
+<div class="aspect-square bg-charcoal relative group overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up of a steaming bowl of curry with vibrant orange and red colors, topped with fresh green cilantro, set against a dark rustic bowl." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC_54lyuUDMcSg0XxxjRm6jxUWErJ4ORXix0fMS3hD9ZjqdBDThEUVlxFqPBDeaIEShQ55zDXvY61n6uH9iI4IkzYSPJrXDIClhN3MESQTxZLWxUucwbKo9E1GiP7faem9z6GB7eDHm4QNl97elsv_0__CMxVe8b0t1YMt8lPJKBilAdUf19JOrF9KoRF0-rEzhKkzYEtC_mSlGilSR4Mqo-EHTE_Mos5tH3zyCcIZrdfkj0lPLC-V"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+<span class="material-symbols-outlined text-ivory">favorite</span>
+</div>
+</div>
+<div class="aspect-square bg-charcoal relative group overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A wide view of the restaurant's entrance showing a massive ornate brass door with intricate traditional patterns under elegant exterior lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTuHrXUz3sOqsIa0UfJLUFWOWWes_x3jZjkWvFEyZUoVpbcXkTU5wSA7QSKmuwHWJ_QIZgKFAmTGkqEB7JAG9iAsJvVmZ7j1G1A06DJPZb20ssG1SHc_tAmnENk_nz8Hwjh8tGdqIG1YnSigqnKVlQA00T7ps98kxoJeSHYCKWdSX6joHkluVO4728o1keE_bGyVg2exZXrqi8mL8_wYxbOCPV3kAi5mEfBe-yUPMqgC1Ov8Wuvjii"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+<span class="material-symbols-outlined text-ivory">favorite</span>
+</div>
+</div>
+<div class="aspect-square bg-charcoal relative group overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A beautifully layered dessert with gold leaf accents on a black plate, with dark chocolate drizzle and scattered berries." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiUcTNL9L1ateqFF14d1DfhND06NG8PP6POJMLkU3PR_oHmRt8XZbeeWFoY6WmyywdZqjQ-1_mW9zttbR9nfgiJA7WWWfMf5jrvxRbj-gBbCxh7URy9XkWp8XNp6PsMleH89q-8ATlTIPJBRBgUcE4X8gVadJtRbs8_tiK-gLDoFinejdTqRzm3VASpNGYWN-jLHsU9UNbkL6H7EUQXPL75yJMtbd908nYKotJpgKf8w1QNZGExLa5"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+<span class="material-symbols-outlined text-ivory">favorite</span>
+</div>
+</div>
+<div class="aspect-square bg-charcoal relative group overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Interior shot showing the private dining room with a long table set for twenty people, featuring silk table runners and massive floor-to-ceiling windows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeEuV8SGuJ27QuzftSX5eybAsC_XmUsYyW_GnVtMKdyfxAspNd0rjZ8j9a7ZBhtaIGtPyotm9Y4gJyZje3m36i6JrX9Yd4lFz_KWYTccZvjKh_LoyY6MKKwYECOO2fcUzKmACPFo_5pERxUEh-FyTBrqs5hyzpgvXj6C80_d0lSIBN8aBZQz2IHtykuQLAlWT6iZAqV0P1BHCkzp-LUMQhR-XT5nuVNaZQyNjOYxaMWklEFip7rEsL"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+<span class="material-symbols-outlined text-ivory">favorite</span>
+</div>
+</div>
+<div class="aspect-square bg-charcoal relative group overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A artistic shot of traditional Indian clay pots used for slow cooking, stacked neatly in a modern open kitchen with professional stainless steel equipment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ8IRMUmJ8rhlNFefH17j1Q-gwMyeVXP5iq1VlNsQMNyi2CHA8gGpU9TOxWdcMpuCaizcnhrCNHP_sNOjmM0_KvhlTsBAq3yGx0YO8mM94lw0ViO-l9eWxR2DWeZLpoRJNhUJxKr2yfUScVLFokjHzSCxblUbQ7QIs7fxlf-rj2V6lMDvqxfVf4HvxZmhhroUqtCCf2sdz07MC8K5f-VPTq1r7ucSvNdC7vTagtc_4hAenggRI6rwv"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+<span class="material-symbols-outlined text-ivory">favorite</span>
+</div>
+</div>
+</div>
+<button class="mt-12 font-label-lg text-label-lg text-royal-gold uppercase tracking-[0.2em] border-b border-royal-gold/30 pb-1 hover:border-royal-gold transition-all">
+        Follow our story on Instagram
+      </button>
+</section>
+</main>
+<!-- Lightbox Overlay (Hidden by Default) -->
+<div class="fixed inset-0 z-[100] lightbox hidden flex items-center justify-center p-8" id="lightbox">
+<button class="absolute top-8 right-8 text-ivory hover:text-royal-gold" onclick="closeLightbox()">
+<span class="material-symbols-outlined text-4xl">close</span>
+</button>
+<img class="max-w-full max-h-full object-contain shadow-2xl border border-royal-gold/10" id="lightbox-img" src=""/>
+</div>
+<!-- Footer Shell -->
+<footer class="bg-deep-maroon border-t border-royal-gold/10 py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2">
+<div class="font-display-lg text-display-lg text-royal-gold mb-unit-4">RR DURBAR</div>
+<p class="font-body-md text-body-md text-ivory/60 max-w-xs mb-8">
+          An arbiter of taste and cultural legacy. Experience the true essence of royal dining heritage.
+        </p>
+<div class="flex gap-4 mb-8">
+<span class="material-symbols-outlined text-royal-gold cursor-pointer hover:scale-110 transition-transform">public</span>
+<span class="material-symbols-outlined text-royal-gold cursor-pointer hover:scale-110 transition-transform">share</span>
+<span class="material-symbols-outlined text-royal-gold cursor-pointer hover:scale-110 transition-transform">mail</span>
+</div>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg uppercase tracking-widest text-royal-gold mb-6">Explore</h4>
+<ul class="flex flex-col gap-4">
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors" href="#">Heritage</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors" href="our-story.html">Our Story</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors" href="#">Private Dining</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors" href="#">Events</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg uppercase tracking-widest text-royal-gold mb-6">Legal</h4>
+<ul class="flex flex-col gap-4">
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors" href="#">Careers</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="mt-20 pt-8 border-t border-royal-gold/5 text-center">
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-ivory/30">© 2024 RR DURBAR. AN ARBITER OF TASTE.</p>
+</div>
+</footer>
+<script>
+    // Simple Filter Logic
+    const filters = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('.masonry-item');
+
+    filters.forEach(filter => {
+      filter.addEventListener('click', () => {
+        // UI State
+        filters.forEach(f => {
+          f.classList.remove('text-royal-gold', 'border-b-2', 'border-royal-gold', 'active');
+          f.classList.add('text-ivory/60');
+        });
+        filter.classList.add('text-royal-gold', 'border-b-2', 'border-royal-gold', 'active');
+        filter.classList.remove('text-ivory/60');
+
+        const category = filter.getAttribute('data-filter');
+
+        // Animation and Filtering
+        items.forEach(item => {
+          item.style.opacity = '0';
+          item.style.transform = 'scale(0.95)';
+          
+          setTimeout(() => {
+            if (category === 'all' || item.getAttribute('data-category') === category) {
+              item.style.display = 'block';
+              setTimeout(() => {
+                item.style.opacity = '1';
+                item.style.transform = 'scale(1)';
+              }, 50);
+            } else {
+              item.style.display = 'none';
+            }
+          }, 300);
+        });
+      });
+    });
+
+    // Lightbox Logic
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+
+    function openLightbox(src) {
+      if(src === 'placeholder') {
+        // Find the placeholder's original data-alt for better realism or just use a fallback
+        lightboxImg.src = "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=2070";
+      } else {
+        lightboxImg.src = src;
+      }
+      lightbox.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      document.body.style.overflow = 'auto';
+    }
+
+    // Close lightbox on click background
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    // Escape key listener
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+</body></html>

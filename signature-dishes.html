@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Signature Dishes | RR DURBAR</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-shadow {
+            box-shadow: 0 4px 24px rgba(212, 175, 55, 0.15);
+        }
+        .text-shadow-gold {
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+        }
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal-on-scroll.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131313;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4A0E0E;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+    </style>
+    <link href="output.css" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body class="bg-background text-on-background selection:bg-royal-gold selection:text-charcoal font-body-md overflow-x-hidden">
+<!-- Navigation -->
+<nav class="bg-charcoal/80 backdrop-blur-md dark:bg-charcoal/80 docked full-width top-0 sticky z-50 shadow-[0_4px_24px_rgba(212,175,55,0.15)]">
+<div class="flex justify-between items-center px-margin-desktop py-unit-2 w-full max-w-container-max mx-auto">
+<div class="font-display-md text-display-md text-royal-gold tracking-tighter">RR DURBAR</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-royal-gold border-b border-royal-gold pb-1 hover:opacity-100 transition-all duration-300" href="index.html">Home</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="menu.html">Menu</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="private-dining.html">Dining</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="catering.html">Catering</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="hidden md:block bg-royal-gold text-charcoal px-gutter py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95">
+        Reserve a Table
+      </button>
+
+<button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden text-royal-gold focus:outline-none flex items-center justify-center p-2">
+    <span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+
+</div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-charcoal/95 backdrop-blur-md fixed top-[72px] left-0 w-full flex flex-col items-center py-8 gap-6 border-t border-royal-gold/20 shadow-xl z-40 h-[calc(100vh-72px)] overflow-y-auto">
+    <a href="index.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Home</a>
+    <a href="menu.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Menu</a>
+    <a href="gallery.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Gallery</a>
+    <a href="private-dining.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Dining</a>
+    <a href="catering.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Catering</a>
+    <a href="our-story.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Our Story</a>
+    <a href="#" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Contact</a>
+    <button class="bg-royal-gold text-charcoal px-8 py-3 mt-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95 w-10/12 max-w-sm rounded-sm">
+        Reserve a Table
+    </button>
+</div>
+<main>
+<!-- Hero Section -->
+<header class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background/60 to-background"></div>
+<div class="relative z-10 text-center px-margin-mobile">
+<span class="font-label-lg text-label-lg uppercase tracking-[0.4em] text-royal-gold block mb-unit-3">The Royal Selection</span>
+<h1 class="font-display-lg text-display-lg md:text-[84px] text-ivory leading-tight mb-unit-4">Signature Dishes</h1>
+<p class="font-body-lg text-body-lg text-ivory/60 max-w-2xl mx-auto italic">A curated collection of time-honored recipes, each a testament to the heritage of the Royal Court.</p>
+</div>
+<div class="absolute bottom-unit-4 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-royal-gold text-3xl">keyboard_double_arrow_down</span>
+</div>
+</header>
+<!-- Signature Dish 1: Raju Gari Kodi Pulao -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-section-gap items-center reveal-on-scroll" id="dish-1">
+<div class="relative group">
+<div class="absolute -inset-4 border border-royal-gold/20 scale-95 group-hover:scale-100 transition-transform duration-700"></div>
+<div class="relative overflow-hidden aspect-[4/5] bg-surface-container shadow-2xl">
+<img alt="Raju Gari Kodi Pulao" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLt8z-Xc4-V_34nzw1Sg4OJ5po5FfzlM9lvf6Akrkjni5bUbiXIF2_l2qQl_If7UdKTktRcTcgELk0Nc0KPE_ZonHzskxcE4FVhSbtiYrXThemZO-K1hoA-tuKtd4iurpYLskbCm6xtd59A346edPT7xeKgoazZIXEyARFXv29Wcaik_N-4nmyz96PgDiSQQCQCSc_w1ifEzul4Y3zEdRgonEi_Dv9pRzO6q_f6M7ktl4j1xP-5yg_61TIs"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-deep-maroon p-unit-4 border border-royal-gold/30 hidden md:block glow-shadow">
+<span class="font-display-md text-royal-gold text-5xl">01</span>
+</div>
+</div>
+<div class="flex flex-col gap-unit-4">
+<div class="space-y-unit-2">
+<h2 class="font-display-lg text-display-lg text-ivory leading-none">Raju Gari <br/><span class="text-royal-gold">Kodi Pulao</span></h2>
+<div class="h-1 w-24 bg-royal-gold"></div>
+</div>
+<div class="flex items-center gap-unit-2 text-burnt-amber">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-lg uppercase tracking-widest">Heritage Recipe</span>
+</div>
+<p class="font-body-lg text-body-lg text-ivory/80 leading-relaxed">
+                    Legend has it that this specific preparation was a favorite of the regional royalty. Unlike common biryanis, the Raju Gari Kodi Pulao is characterized by its delicate balance of spice and the aroma of short-grain Chittimutyalu rice. Every grain is infused with a slow-cooked chicken stock, finished with a generous drizzle of clarified ghee and fried cashews.
+                </p>
+<div class="bg-surface-container-high p-unit-4 border-l-4 border-royal-gold">
+<h4 class="font-label-lg text-royal-gold uppercase mb-unit-1">Chef's Notes</h4>
+<p class="font-body-md text-ivory/70 italic">"The secret lies in the 'Dum' process—we seal the vessel with dough to trap every molecule of flavor until it reaches your table. It's not just a dish; it's an heirloom."</p>
+</div>
+<div class="mt-unit-4 flex items-center gap-gutter">
+<button class="hidden md:block bg-royal-gold text-charcoal px-unit-6 py-unit-2 font-label-lg uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all glow-shadow">
+                        Reserve a Table
+                    </button>
+<span class="font-display-md text-ivory">₹845</span>
+</div>
+</div>
+</section>
+<!-- Signature Dish 2: Butta Biryani -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-section-gap items-center reveal-on-scroll" id="dish-2">
+<div class="order-2 md:order-1 flex flex-col gap-unit-4">
+<div class="space-y-unit-2">
+<h2 class="font-display-lg text-display-lg text-ivory leading-none">The Rustic <br/><span class="text-royal-gold">Butta Biryani</span></h2>
+<div class="h-1 w-24 bg-royal-gold"></div>
+</div>
+<div class="flex items-center gap-unit-2 text-burnt-amber">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="font-label-lg uppercase tracking-widest">Organic Earthy Tradition</span>
+</div>
+<p class="font-body-lg text-body-lg text-ivory/80 leading-relaxed">
+                    Served in a traditional hand-woven bamboo basket (Butta) lined with aromatic banana leaves, this biryani brings the rustic soul of the Deccan to the luxury of our Durbar. The heat of the biryani releases the natural oils of the banana leaf, imparting a subtle, earthy sweetness that contrasts beautifully with our bold spice blend.
+                </p>
+<div class="bg-surface-container-high p-unit-4 border-l-4 border-royal-gold">
+<h4 class="font-label-lg text-royal-gold uppercase mb-unit-1">Chef's Notes</h4>
+<p class="font-body-md text-ivory/70 italic">"The bamboo basket isn't just for show. It allows the biryani to 'breathe' differently than in metal pots, resulting in a lighter texture that guests find surprisingly refreshing."</p>
+</div>
+<div class="mt-unit-4 flex items-center gap-gutter">
+<button class="hidden md:block bg-royal-gold text-charcoal px-unit-6 py-unit-2 font-label-lg uppercase tracking-widest hover:brightness-110 active:scale-95 transition-all glow-shadow">
+                        Reserve a Table
+                    </button>
+<span class="font-display-md text-ivory">₹920</span>
+</div>
+</div>
+<div class="order-1 md:order-2 relative group">
+<div class="absolute -inset-4 border border-royal-gold/20 scale-95 group-hover:scale-100 transition-transform duration-700"></div>
+<div class="relative overflow-hidden aspect-[4/5] bg-surface-container shadow-2xl">
+<img alt="Butta Biryani" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLuklEdtdb2nnEHlbuqE3OGEzLnfhRIeQ4pl81OjBU36Ipk59l7-Bvsb5lQXskrxW4ErRaKZv6atYGIos9fWN2_01Deo9LfcUxO8OfNsezvNzKTeZClIG8u5IwhYYIlMRLYCSgj7lkyGuv4BeN3XIdBoNrK7FQgf4KSmXvnZtFi7W3l_czCMqaAKOrf1eYfN66STFDVhGKWbgzImC8W7B0Hmuv1UbiqdbEpCv02lADu9WYfV-c__Zd1Y9g"/>
+</div>
+<div class="absolute -top-8 -left-8 bg-deep-maroon p-unit-4 border border-royal-gold/30 hidden md:block glow-shadow">
+<span class="font-display-md text-royal-gold text-5xl">02</span>
+</div>
+</div>
+</section>
+<!-- Decorative Quote Section -->
+<section class="py-section-gap bg-deep-maroon/20 relative">
+
+<div class="max-w-4xl mx-auto text-center px-margin-mobile relative z-10">
+<span class="material-symbols-outlined text-royal-gold text-6xl mb-unit-4 opacity-50">format_quote</span>
+<blockquote class="font-display-md text-display-md text-ivory italic leading-tight mb-unit-6">
+                    "Gastronomy is the silent language of history, spoken through fire, spice, and time."
+                </blockquote>
+<cite class="font-label-lg uppercase tracking-[0.3em] text-royal-gold">— The Royal Chef de Cuisine</cite>
+</div>
+</section>
+<!-- Reservation CTA Bento Grid -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter h-auto md:h-[600px]">
+<div class="md:col-span-2 relative group overflow-hidden bg-charcoal">
+<div class="absolute inset-0 bg-black/40 z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="A luxurious high-end restaurant dining hall at night, featuring dark wood paneling, glowing warm amber lighting, ornate golden chandeliers, and intimate table settings with white linen and silver cutlery. Minimalist and cinematic atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRNjXT1nFIv0rLNMRXJqkU1JusqnJqkjBnL1sJDpppXKOnykFC2pzafx45V3p_hLbYlYfS2F8LqvrD2PxqHrXViQYKLE631mIfPBYfWKiLzrEZREfWWeU3GTvRHc49wEMSV3DMVrrQ-d8f_cgz8FPY1NMJBg2aodZ4ySjsvOceLrEK5Q9Vatxiw-y8I9MovvBmbedWhBJDUu7e2F9pUg5D5xbxfvvgx-0bi77dToqg3a5u7KtULuS7"/>
+<div class="absolute inset-0 z-20 flex flex-col justify-end p-unit-6 bg-gradient-to-t from-black/80 to-transparent">
+<h3 class="font-display-md text-ivory mb-unit-2">Experience the Durbar</h3>
+<p class="font-body-md text-ivory/80 max-w-lg mb-unit-4">Book your evening of royal indulgence. Our dining halls are prepared for your arrival.</p>
+<button class="w-fit bg-royal-gold text-charcoal px-unit-6 py-unit-2 font-label-lg uppercase tracking-widest hover:brightness-110 transition-all">Book Your Table</button>
+</div>
+</div>
+<div class="grid grid-rows-2 gap-gutter">
+<div class="bg-deep-maroon p-unit-6 border border-royal-gold/20 flex flex-col justify-center items-center text-center group hover:bg-deep-maroon/80 transition-colors">
+<span class="material-symbols-outlined text-royal-gold text-4xl mb-unit-2 transition-transform group-hover:scale-125 duration-500">restaurant_menu</span>
+<h4 class="font-title-lg text-ivory mb-unit-1">Main Menu</h4>
+<a class="font-label-sm text-royal-gold uppercase tracking-widest border-b border-royal-gold/30 hover:border-royal-gold" href="#">View Full Menu</a>
+</div>
+<div class="bg-surface-container p-unit-6 border border-royal-gold/10 flex flex-col justify-center items-center text-center group hover:border-royal-gold/40 transition-colors">
+<span class="material-symbols-outlined text-royal-gold text-4xl mb-unit-2 transition-transform group-hover:scale-125 duration-500">history_edu</span>
+<h4 class="font-title-lg text-ivory mb-unit-1">Heritage Story</h4>
+<a class="font-label-sm text-royal-gold uppercase tracking-widest border-b border-royal-gold/30 hover:border-royal-gold" href="#">Discover Our Legacy</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-deep-maroon py-section-gap border-t border-royal-gold/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-display-lg text-display-lg text-royal-gold mb-unit-4">RR DURBAR</div>
+<p class="font-body-md text-ivory/60 mb-unit-4">An arbiter of taste and cultural legacy. Preserving the recipes of kings since 1988.</p>
+</div>
+<div class="md:col-span-1">
+<h5 class="font-label-lg text-royal-gold uppercase mb-unit-4">Navigation</h5>
+<ul class="space-y-unit-2">
+<li><a class="font-body-md text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Heritage</a></li>
+<li><a class="font-body-md text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="our-story.html">Our Story</a></li>
+<li><a class="font-body-md text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Private Dining</a></li>
+<li><a class="font-body-md text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Events</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h5 class="font-label-lg text-royal-gold uppercase mb-unit-4">Contact</h5>
+<ul class="space-y-unit-2">
+<li class="font-body-md text-ivory/60">Royal Palace Road, Suite 400</li>
+<li class="font-body-md text-ivory/60">Hyderabad, TS 500033</li>
+<li class="font-body-md text-ivory/60">+91 40 2288 9911</li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h5 class="font-label-lg text-royal-gold uppercase mb-unit-4">Join the Court</h5>
+<p class="font-body-md text-ivory/60 mb-unit-4">Receive invitations to private tastings and royal events.</p>
+<div class="flex">
+<input class="bg-transparent border-b border-royal-gold/40 text-ivory px-unit-1 py-unit-1 focus:outline-none focus:border-royal-gold w-full transition-all" placeholder="Email" type="email"/>
+<button class="text-royal-gold ml-unit-2"><span class="material-symbols-outlined">arrow_forward</span></button>
+</div>
+</div>
+</div>
+<div class="mt-section-gap px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-unit-4">
+<p class="font-label-sm text-ivory/60">© 2024 RR DURBAR. AN ARBITER OF TASTE.</p>
+<div class="flex gap-gutter">
+<a class="font-label-sm text-ivory/60 hover:text-royal-gold uppercase" href="#">Careers</a>
+<a class="font-label-sm text-ivory/60 hover:text-royal-gold uppercase" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+<script>
+        // Reveal on scroll functionality
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-on-scroll').forEach((el) => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll for nav links (if needed)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                document.querySelector(targetId).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>

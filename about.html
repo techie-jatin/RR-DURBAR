@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About RR DURBAR | An Arbiter of Taste</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glow-gold {
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+        }
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease-out;
+        }
+        .scroll-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, transparent, #D4AF37, transparent);
+        }
+    </style>
+    <link href="output.css" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body class="bg-background text-on-background selection:bg-royal-gold selection:text-charcoal font-body-md overflow-x-hidden">
+<!-- Navigation -->
+<nav class="bg-charcoal/80 backdrop-blur-md dark:bg-charcoal/80 docked full-width top-0 sticky z-50 shadow-[0_4px_24px_rgba(212,175,55,0.15)]">
+<div class="flex justify-between items-center px-margin-desktop py-unit-2 w-full max-w-container-max mx-auto">
+<div class="font-display-md text-display-md text-royal-gold tracking-tighter">RR DURBAR</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-royal-gold border-b border-royal-gold pb-1 hover:opacity-100 transition-all duration-300" href="index.html">Home</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="menu.html">Menu</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="private-dining.html">Dining</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="catering.html">Catering</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="hidden md:block bg-royal-gold text-charcoal px-gutter py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95">
+        Reserve a Table
+      </button>
+
+<button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden text-royal-gold focus:outline-none flex items-center justify-center p-2">
+    <span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+
+</div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-charcoal/95 backdrop-blur-md fixed top-[72px] left-0 w-full flex flex-col items-center py-8 gap-6 border-t border-royal-gold/20 shadow-xl z-40 h-[calc(100vh-72px)] overflow-y-auto">
+    <a href="index.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Home</a>
+    <a href="menu.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Menu</a>
+    <a href="gallery.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Gallery</a>
+    <a href="private-dining.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Dining</a>
+    <a href="catering.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Catering</a>
+    <a href="our-story.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Our Story</a>
+    <a href="#" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Contact</a>
+    <button class="bg-royal-gold text-charcoal px-8 py-3 mt-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95 w-10/12 max-w-sm rounded-sm">
+        Reserve a Table
+    </button>
+</div>
+<main>
+<!-- Hero & Breadcrumbs -->
+<section class="relative h-[60vh] flex flex-col items-center justify-center text-center px-margin-mobile">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-charcoal/40 via-background/80 to-background z-10"></div>
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic, low-angle shot of a luxurious royal dining hall with vaulted ceilings, intricate golden wood carvings on the walls, and soft warm ambient lighting reflecting off polished mahogany tables. The atmosphere is quiet, opulent, and steeped in heritage." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBsZk643rgmUbEzE09mPbDqzXxoDEl2mmJig2xlsMjcEfYuHSlOz5wHU37i3GzRDYfBB7EvIEXwvN8gd7-VbmHPQAiWs6BKkM19V_aHceAULRgAqB1tuWEEeNPJhmTM0nHY38kxUeM7Y9aTsmPO8G8W0144tBPzzqhTP04oTgM4JGnfubYLwK6430N_uzDyGI2QEzsIwL0GjtIoeW66Rr4uAgb80cduHhHN2QZLFkiQ2BpoO7HLjGRC')"></div>
+</div>
+<div class="relative z-20 space-y-unit-2">
+<nav class="flex items-center justify-center gap-2 font-label-sm text-label-sm uppercase tracking-widest text-royal-gold/60 mb-4">
+<a class="hover:text-royal-gold transition-colors" href="index.html">Home</a>
+<span class="material-symbols-outlined text-[12px]">chevron_right</span>
+<span class="text-royal-gold">Our Story</span>
+</nav>
+<h1 class="font-display-lg text-display-lg text-royal-gold glow-gold">Crafting Legacies</h1>
+<p class="font-body-lg text-body-lg text-ivory/80 max-w-2xl mx-auto italic">"An arbiter of taste, serving the echoes of royal heritage in every bite."</p>
+</div>
+</section>
+<!-- The RR Durbar Legacy -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto grid md:grid-cols-2 gap-section-gap items-center scroll-reveal">
+<div class="space-y-6">
+<h2 class="font-headline-lg text-headline-lg text-royal-gold uppercase tracking-tighter">The RR Durbar Legacy</h2>
+<div class="w-20 h-px bg-royal-gold"></div>
+<p class="font-body-lg text-body-lg text-ivory/90 leading-relaxed">
+                    Born from a passion for culinary excellence, RR Durbar stands as a beacon of high-quality specialty dining in Vijayawada. Every dish is a meticulous composition, designed to suit every discerning taste bud that walks through our doors.
+                </p>
+<p class="font-body-md text-body-md text-ivory/70">
+                    We believe that a meal is more than just sustenance—it is a performance. From the sourcing of authentic spices to the final flourish of a garnish, we preserve the traditions of the royal courts while embracing modern culinary techniques.
+                </p>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 border border-royal-gold/20 translate-x-4 translate-y-4 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-500"></div>
+<img class="w-full aspect-square object-cover shadow-2xl relative z-10" data-alt="A master chef in a pristine white uniform carefully garnishing a signature specialty dish of spicy kebabs served on a brass platter. The lighting is dramatic and moody, highlighting the steam rising from the food and the vibrant colors of fresh herbs and spices." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSCspF1rqDabkWCfet7h-bO8N_AoIQswjWqQLgGyPYZ7Z2v9u6DelmZfo7ot9VkTifYbIREEz-3Sfg3a_FuK3QUYTTttGvk9fwFN4v1npajlCLEi8DFfIjivcaErUWoJdwHh8ZeP2dZobya5t3zXWgsiH7mjoES5YiBGtJtkxnkpfLgqvn-S4-PG3qVLURZPZLzYDixUTbA58PDhtv6BUSHS3t-GeosAoD7uLiNCRX_n4GczYgBMYf"/>
+</div>
+</section>
+<!-- Philosophy & Heritage -->
+<section class="bg-deep-maroon/20 py-section-gap border-y border-royal-gold/10 overflow-hidden">
+<div class="px-margin-desktop max-w-container-max mx-auto grid md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7 scroll-reveal">
+<div class="relative">
+<img class="w-full h-[400px] md:h-[600px] object-cover shadow-[0_24px_48px_rgba(0,0,0,0.5)]" src="https://lh3.googleusercontent.com/aida/AP1WRLuiGkcDXvmWKOFJMTyehI421Yk0HVzxFUkVasy1ud-sCYEad72P-xFVqwQUS3fzRtgYSQV_WVO3je11TC-9nVfQojQmeOKfpYYyDS0JlJT-ujOQIhz36fpZLZ_J0NHg1YTNc6IYWpea74cJc5xtBA1CsFmBCl2Pea1MPi3uWUPzt42tD9AnIizX9dKzCrjD36LIs2oU0X42gVh_DSjij2cY_ZEtfmdIbPeUULpuJGc12ak5zJTpzu8LCPM"/>
+<div class="absolute -bottom-8 -right-8 bg-charcoal p-unit-4 border border-royal-gold/30 hidden lg:block">
+<p class="font-display-md text-display-md text-royal-gold/20 leading-none">Est. 1998</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-5 space-y-8 md:pl-margin-desktop scroll-reveal">
+<span class="font-label-lg text-label-lg text-royal-gold uppercase tracking-[0.3em]">Our Spirit</span>
+<h2 class="font-headline-lg text-headline-lg text-ivory">Philosophy &amp; Heritage</h2>
+<p class="font-body-lg text-body-lg text-ivory/80">
+                        Our philosophy is simple: Authenticity without compromise. We draw inspiration from the 'Durbar'—the royal court where the finest minds and flavors gathered to celebrate culture.
+                    </p>
+<div class="space-y-6 pt-4">
+<div class="border-l-2 border-royal-gold pl-6">
+<h4 class="font-title-lg text-title-lg text-royal-gold mb-2">Our Mission</h4>
+<p class="font-body-md text-body-md text-ivory/70">To deliver an unparalleled royal dining experience by blending traditional regional flavors with world-class hospitality.</p>
+</div>
+<div class="border-l-2 border-royal-gold pl-6">
+<h4 class="font-title-lg text-title-lg text-royal-gold mb-2">Our Vision</h4>
+<p class="font-body-md text-body-md text-ivory/70">To be the global benchmark for luxury ethnic cuisine, preserving our heritage for the next generation of food connoisseurs.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline of Milestones -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto text-center scroll-reveal">
+<h2 class="font-display-md text-display-md text-royal-gold mb-unit-4">A Journey Across Vijayawada</h2>
+<p class="font-label-lg text-label-lg text-ivory/60 uppercase tracking-widest mb-16">6 Landmarks of Taste</p>
+<div class="relative max-w-4xl mx-auto py-10">
+<!-- Vertical Line -->
+<div class="absolute left-1/2 top-0 bottom-0 w-px timeline-line -translate-x-1/2"></div>
+<!-- Milestone 1 -->
+<div class="relative grid grid-cols-2 gap-gutter mb-20">
+<div class="text-right pr-12">
+<span class="font-display-md text-display-md text-royal-gold leading-none block">2012</span>
+<h4 class="font-title-lg text-title-lg text-ivory mt-2">The Genesis</h4>
+<p class="font-body-md text-body-md text-ivory/60 mt-2">Opening our first doors in the heart of the city.</p>
+</div>
+<div class="relative flex items-center">
+<div class="absolute left-[-6px] w-3 h-3 rounded-full bg-royal-gold ring-4 ring-background z-10"></div>
+<div class="pl-12">
+<img class="w-48 h-32 object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Vintage black and white photograph of the original RR Durbar restaurant entrance with a grand wooden door and classic brass signage, evoking a sense of nostalgia and beginning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD19rGnA1Is97NboZSDm8HdD8LGR6JHO0nSh0rgEVYbs6AAsZgSmSxCqTfRTQfGfc8YwDLrJjjzdal0l6aGM_2DggdCA619apQHQsgaE4BEYNs9wQHg4mVr5rvae00LQXluDuhudD3bw-i4376QtmTvxO2c8sxDL0yD2KhlTjekiNohKdLuLi-l8YuHmbfuYzq9byLyzKKjSVbBESYW4jKnDyUAtUQmzFAk4Jhw312x-C1wPluS5O9e"/>
+</div>
+</div>
+</div>
+<!-- Milestone 2 -->
+<div class="relative grid grid-cols-2 gap-gutter mb-20">
+<div class="flex items-center justify-end">
+<div class="pr-12">
+<img class="w-48 h-32 object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="A modern architectural shot of a sleek restaurant exterior at dusk with warm golden lighting glowing from large floor-to-ceiling windows, showcasing the growth into more contemporary spaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1hup5t8kpLakHuzqYbB-kidW5lVbR1ipr5U5KwpqrXrVARBjv0RHXLZtMA35LY5_kwCQCtTd-36n4QMEYqvbfs683TO60LlMH9W6Fid-h1kjy4-E5bSmp3CKe-qVpftyp7Qx1hBckbcqNTGG9kxOnAaqdRyR1JsBDHG0uIsnqZP_MxXOWzqOCV_u6-4_fijcvo9ae24NxOKHYVwKQK2HscF5nfwxbqCkknL4ltpDvX4Hc0M6EqKsf"/>
+</div>
+</div>
+<div class="relative text-left pl-12">
+<div class="absolute left-[-6px] top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-royal-gold ring-4 ring-background z-10"></div>
+<span class="font-display-md text-display-md text-royal-gold leading-none block">2016</span>
+<h4 class="font-title-lg text-title-lg text-ivory mt-2">Expanding the Court</h4>
+<p class="font-body-md text-body-md text-ivory/60 mt-2">Launching our 3rd outlet with an expanded signature menu.</p>
+</div>
+</div>
+<!-- Milestone 3 -->
+<div class="relative grid grid-cols-2 gap-gutter">
+<div class="text-right pr-12">
+<span class="font-display-md text-display-md text-royal-gold leading-none block">2024</span>
+<h4 class="font-title-lg text-title-lg text-ivory mt-2">Six Outlets Strong</h4>
+<p class="font-body-md text-body-md text-ivory/60 mt-2">Now serving thousands of patrons across Vijayawada.</p>
+</div>
+<div class="relative flex items-center">
+<div class="absolute left-[-6px] w-3 h-3 rounded-full bg-royal-gold ring-4 ring-background z-10"></div>
+<div class="pl-12">
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-royal-gold" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<span class="material-symbols-outlined text-royal-gold" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<span class="material-symbols-outlined text-royal-gold" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<span class="material-symbols-outlined text-royal-gold" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<span class="material-symbols-outlined text-royal-gold" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<span class="material-symbols-outlined text-royal-gold" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interior Gallery Section -->
+<section class="py-section-gap bg-surface-container-low scroll-reveal">
+<div class="px-margin-desktop max-w-container-max mx-auto mb-16 text-center">
+<h2 class="font-headline-lg text-headline-lg text-ivory uppercase">Explore Our Spaces</h2>
+<p class="font-body-md text-body-md text-ivory/50 mt-4">Every corner tells a story of royalty.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 px-4">
+<div class="overflow-hidden group h-[400px]">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A close-up of an ornate golden wall carving featuring traditional Indian motifs, illuminated by soft side-lighting that emphasizes the texture and craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4MtTxQrp5BmkCxvi5wXk8SZLQoXwjVgwJ5cHQnyfBpzKTVUkDSqxznxHxm32c7GbQtYJpirnBUZ8tw0qG-7jGrwOTeAZI-ETZcdpFNu77c9iBzZyuP-9i_KCgfUhRDiQIMg6vy0dJFT864HF9DKFXUfCw08SWbWC_E-K5lENwHJTeM_D3bags877KZDyD2gUF-xHfuW8BhB1zfxGYecBbjRH-H8NOVqWCENM4q7Kt654HuS9toIM1"/>
+</div>
+<div class="overflow-hidden group h-[400px] md:mt-12">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A wide interior shot of a private dining booth with plush velvet seating, a dark wood table set with fine porcelain, and a backdrop of a silhouetted arched window." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNjMZDhgV3PNDxPQRJ_jL6oR1I_ehL8N63De2VCNGZi0zLOYPmRcR8CjtTnwWW4Xgz0fKo1r_ruCTZxodwy9OHNcESmAxhSG6twUjJ6PhPFPQpicVm_aTICyzrjZqn6FMOML8Ps2BAzyf0gxpvzIjnFUAq1mGAWqKASy8oEYBBLoDhaO1-EeDz9TuH1NEfsjpiU7jtO6YDfP-QtUa8mHuVMef29sL71ctjFgktLVLEcMmZWlJ8rKxc"/>
+</div>
+<div class="overflow-hidden group h-[400px]">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Detail shot of a crystal chandelier hanging from a decorative ceiling, its reflections dancing on the dark wood surfaces of the restaurant below." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8Xp0y1wtmg48j2dmw7I7tmA9-Mo3HlbbYuCaduXQwZ4oVE9xLs22RZg1kDLNKFIoeaftv-muSgP2IKY--ETQ3rYC0cie5Zxloam2ejlL6sjCee8RQmRHWr7ez11a6qKsIoImmEXuDgYQtPA7rFuV8uaxMAJEzgA_Y9GsE-SIj5B7yL_IJkeeFxR2lqBwKxaH-mC1uJbeT0pX65N_hBGVOy1TefKfAjlRbHIj_gA31mkd4BwUYQRmI"/>
+</div>
+<div class="overflow-hidden group h-[400px] md:mt-12">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="The grand entrance hallway of RR Durbar, featuring a red carpet, polished brass pillars, and warm glowing lanterns leading the way into the dining area." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzGZCjLBhjE9lbblDUO7jkutOUJVhfqFD-e5JOma5cXtaVfFCnpuicCho4Fa8bS8xCMNp4fbHekXHaJq0oP-8UqD1baCXlZEB_yJ7s2PuHcp0cjUnY5hTDamaw2GUrNqkO-H2Z9sINi3orTZ06TwFoBOCyY1t74JQHSeSYLUYwojhVqWzrajNaP1b30wJjnxEXqV1unlz9XOsEuhVqPjqHbpB-F3mRXdyz7rQunozNV6kwYM2xfidn"/>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap text-center relative overflow-hidden scroll-reveal">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(74,14,14,0.3)_0%,transparent_70%)] pointer-events-none"></div>
+<div class="relative z-10 max-w-2xl mx-auto px-margin-mobile">
+<h2 class="font-display-md text-display-md text-ivory mb-8">Ready for a Royal Feast?</h2>
+<p class="font-body-lg text-body-lg text-ivory/70 mb-12">Discover the specialty dishes that have defined our legacy for over a decade.</p>
+<a class="inline-block bg-royal-gold text-charcoal px-12 py-5 font-label-lg text-label-lg uppercase tracking-[0.2em] transition-all duration-300 hover:shadow-[0_0_30px_rgba(212,175,55,0.4)] hover:-translate-y-1" href="#">
+                    Explore Our Menu
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-deep-maroon dark:bg-surface-container-lowest full-width py-section-gap border-t border-royal-gold/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-display-lg text-display-lg text-royal-gold mb-unit-4 uppercase">RR DURBAR</div>
+<p class="font-body-md text-body-md text-ivory/60 italic">An arbiter of taste. Preserving culinary heritage for the modern epicurean.</p>
+</div>
+<div>
+<h5 class="font-headline-lg text-headline-lg text-royal-gold mb-6 text-sm uppercase tracking-widest">Heritage</h5>
+<ul class="space-y-4">
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="our-story.html">Our Story</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Heritage</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-headline-lg text-headline-lg text-royal-gold mb-6 text-sm uppercase tracking-widest">Experience</h5>
+<ul class="space-y-4">
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Private Dining</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Events</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="gallery.html">Gallery</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-headline-lg text-headline-lg text-royal-gold mb-6 text-sm uppercase tracking-widest">Legal</h5>
+<ul class="space-y-4">
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Privacy Policy</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Terms of Use</a></li>
+</ul>
+</div>
+</div>
+<div class="px-margin-desktop max-w-container-max mx-auto mt-20 pt-8 border-t border-royal-gold/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label-sm text-label-sm uppercase text-ivory/40 tracking-widest">© 2024 RR DURBAR. AN ARBITER OF TASTE.</p>
+<div class="flex gap-6">
+<a class="text-royal-gold opacity-60 hover:opacity-100 transition-opacity" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-royal-gold opacity-60 hover:opacity-100 transition-opacity" href="#"><span class="material-symbols-outlined">pin_drop</span></a>
+<a class="text-royal-gold opacity-60 hover:opacity-100 transition-opacity" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+</footer>
+<script>
+        // Scroll Reveal Animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+
+        // Smooth Scroll Micro-interactions
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>404 - Page Not Found | RR DURBAR</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<style>
+        body {
+            background-color: #131313;
+            color: #FFFFF0;
+            margin: 0;
+            overflow-x: hidden;
+        }
+        .cinematic-vignette {
+            background: radial-gradient(circle, transparent 20%, rgba(19, 19, 19, 0.9) 100%);
+        }
+        .gold-glow {
+            filter: drop-shadow(0 0 15px rgba(212, 175, 55, 0.3));
+        }
+        .fade-in {
+            animation: fadeIn 1.5s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+    <link href="output.css" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-royal-gold selection:text-charcoal">
+<!-- Navigation -->
+<nav class="bg-charcoal/80 backdrop-blur-md dark:bg-charcoal/80 docked full-width top-0 sticky z-50 shadow-[0_4px_24px_rgba(212,175,55,0.15)]">
+<div class="flex justify-between items-center px-margin-desktop py-unit-2 w-full max-w-container-max mx-auto">
+<div class="font-display-md text-display-md text-royal-gold tracking-tighter">RR DURBAR</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-royal-gold border-b border-royal-gold pb-1 hover:opacity-100 transition-all duration-300" href="index.html">Home</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="menu.html">Menu</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="private-dining.html">Dining</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="catering.html">Catering</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="hidden md:block bg-royal-gold text-charcoal px-gutter py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95">
+        Reserve a Table
+      </button>
+
+<button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden text-royal-gold focus:outline-none flex items-center justify-center p-2">
+    <span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+
+</div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-charcoal/95 backdrop-blur-md fixed top-[72px] left-0 w-full flex flex-col items-center py-8 gap-6 border-t border-royal-gold/20 shadow-xl z-40 h-[calc(100vh-72px)] overflow-y-auto">
+    <a href="index.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Home</a>
+    <a href="menu.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Menu</a>
+    <a href="gallery.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Gallery</a>
+    <a href="private-dining.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Dining</a>
+    <a href="catering.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Catering</a>
+    <a href="our-story.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Our Story</a>
+    <a href="#" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Contact</a>
+    <button class="bg-royal-gold text-charcoal px-8 py-3 mt-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95 w-10/12 max-w-sm rounded-sm">
+        Reserve a Table
+    </button>
+</div>
+<main class="relative min-h-screen flex flex-col items-center justify-center text-center px-margin-mobile md:px-margin-desktop overflow-hidden">
+<!-- Background Imagery (Cinematic Backdrop) -->
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center scale-105 opacity-40" data-alt="A moody, high-end cinematic long shot of an empty, dimly lit royal banquet hall with ornate gold carvings on dark wooden pillars. The atmosphere is thick with a soft golden haze and dust motes dancing in a single shaft of light. The floor is polished dark marble reflecting the ambient warmth. The aesthetic is extremely luxurious, leaning into a charcoal and deep maroon palette with vibrant gold accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZ6Wal48TnLVN_yKLdWvIQdM6t4axlJp55KPCNvoWLAwdNfpk4JXYEtG0NmCkkOyS06pLLqeWU0aWmBk7x7J9Ifn9Tovt-cPDmNBABuiA5YkGSp3CJD3yyMvCNEwii4osNHhf69sSXwwOYAoZwfGOLfdgL8IkcoNLxX48tPvbT_cqoypubvWgYBy-Kho8GdZ3GuC_dgnenunDi-b4TQ7anMDQ1ewxVHrC_4pJLUZ9ftpbxRjfwrYrg')"></div>
+<div class="absolute inset-0 cinematic-vignette"></div>
+</div>
+<!-- Error Content Section -->
+<div class="relative z-10 max-w-3xl flex flex-col items-center space-y-unit-4 fade-in">
+<!-- Large 404 Motif -->
+<div class="relative mb-unit-6">
+<h1 class="font-display-lg text-[120px] md:text-[180px] leading-none text-royal-gold/20 select-none">404</h1>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-[80px] md:text-[120px] text-royal-gold gold-glow" style="font-variation-settings: 'wght' 100;">explore_off</span>
+</div>
+</div>
+<!-- Message -->
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-ivory max-w-2xl">
+                The path to royalty seems to have drifted.
+            </h2>
+<p class="font-body-lg text-body-lg text-ivory/70 max-w-lg italic">
+                Let us guide you back to the court.
+            </p>
+<!-- Actions (Bento-lite CTA Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter pt-unit-8 w-full">
+<!-- Return Home -->
+<a class="group relative flex flex-col items-center justify-center p-unit-6 bg-deep-maroon/40 border border-royal-gold/10 backdrop-blur-sm transition-all duration-500 hover:bg-royal-gold hover:text-charcoal overflow-hidden" href="#">
+<span class="material-symbols-outlined mb-unit-2 text-royal-gold group-hover:text-charcoal transition-colors">home</span>
+<span class="font-label-lg text-label-lg uppercase tracking-widest">Return Home</span>
+<div class="absolute -bottom-2 -right-2 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[64px]">home</span>
+</div>
+</a>
+<!-- Explore Menu -->
+<a class="group relative flex flex-col items-center justify-center p-unit-6 bg-deep-maroon/40 border border-royal-gold/10 backdrop-blur-sm transition-all duration-500 hover:bg-royal-gold hover:text-charcoal overflow-hidden" href="#">
+<span class="material-symbols-outlined mb-unit-2 text-royal-gold group-hover:text-charcoal transition-colors">restaurant_menu</span>
+<span class="font-label-lg text-label-lg uppercase tracking-widest">Explore Menu</span>
+<div class="absolute -bottom-2 -right-2 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[64px]">restaurant_menu</span>
+</div>
+</a>
+<!-- Make a Reservation -->
+<a class="group relative flex flex-col items-center justify-center p-unit-6 bg-deep-maroon/40 border border-royal-gold/10 backdrop-blur-sm transition-all duration-500 hover:bg-royal-gold hover:text-charcoal overflow-hidden" href="#">
+<span class="material-symbols-outlined mb-unit-2 text-royal-gold group-hover:text-charcoal transition-colors">event_seat</span>
+<span class="font-label-lg text-label-lg uppercase tracking-widest">Reservations</span>
+<div class="absolute -bottom-2 -right-2 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[64px]">event_seat</span>
+</div>
+</a>
+</div>
+</div>
+<!-- Atmospheric Floating Elements -->
+<div class="absolute inset-0 pointer-events-none" id="particles"></div>
+</main>
+<!-- Simple Footer Anchor -->
+<footer class="absolute bottom-0 w-full py-unit-4 flex flex-col items-center border-t border-royal-gold/5 bg-background/50 backdrop-blur-sm">
+<p class="font-label-sm text-label-sm uppercase text-ivory/40 tracking-widest">© 2024 RR DURBAR. AN ARBITER OF TASTE.</p>
+</footer>
+<script>
+        // Atmospheric Micro-interaction: Subtle drifting particles
+        const particlesContainer = document.getElementById('particles');
+        const particleCount = 15;
+
+        for (let i = 0; i < particleCount; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'absolute bg-royal-gold/20 rounded-full';
+            
+            const size = Math.random() * 3 + 1;
+            particle.style.width = `${size}px`;
+            particle.style.height = `${size}px`;
+            
+            resetParticle(particle);
+            particlesContainer.appendChild(particle);
+            
+            animateParticle(particle);
+        }
+
+        function resetParticle(p) {
+            p.style.left = `${Math.random() * 100}%`;
+            p.style.top = `${Math.random() * 100}%`;
+            p.style.opacity = '0';
+        }
+
+        function animateParticle(p) {
+            const duration = Math.random() * 15000 + 10000;
+            const targetX = (Math.random() - 0.5) * 200;
+            const targetY = (Math.random() - 0.5) * 200;
+
+            p.animate([
+                { transform: 'translate(0, 0)', opacity: 0 },
+                { opacity: 0.4, offset: 0.5 },
+                { transform: `translate(${targetX}px, ${targetY}px)`, opacity: 0 }
+            ], {
+                duration: duration,
+                iterations: Infinity,
+                easing: 'ease-in-out'
+            });
+        }
+
+        // Mouse hover parallax effect for the 404 text
+        document.addEventListener('mousemove', (e) => {
+            const h1 = document.querySelector('h1');
+            const x = (window.innerWidth / 2 - e.pageX) / 50;
+            const y = (window.innerHeight / 2 - e.pageY) / 50;
+            h1.style.transform = `translate(${x}px, ${y}px)`;
+        });
+    </script>
+</body></html>

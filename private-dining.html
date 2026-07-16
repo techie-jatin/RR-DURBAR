@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Private Dining | RR DURBAR</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<style>
+    body {
+      background-color: #131313;
+      color: #e4e2e1;
+      overflow-x: hidden;
+    }
+    .glass-card {
+      background: rgba(74, 14, 14, 0.4);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(212, 175, 55, 0.1);
+    }
+    .glow-shadow {
+      box-shadow: 0 4px 24px rgba(212, 175, 55, 0.15);
+    }
+    .line-drawing {
+      position: absolute;
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+    }
+  </style>
+    <link href="output.css" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body class="font-body-md text-body-md">
+<!-- Navigation -->
+<nav class="bg-charcoal/80 backdrop-blur-md dark:bg-charcoal/80 docked full-width top-0 sticky z-50 shadow-[0_4px_24px_rgba(212,175,55,0.15)]">
+<div class="flex justify-between items-center px-margin-desktop py-unit-2 w-full max-w-container-max mx-auto">
+<div class="font-display-md text-display-md text-royal-gold tracking-tighter">RR DURBAR</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-royal-gold border-b border-royal-gold pb-1 hover:opacity-100 transition-all duration-300" href="index.html">Home</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="menu.html">Menu</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="private-dining.html">Dining</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="catering.html">Catering</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="hidden md:block bg-royal-gold text-charcoal px-gutter py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95">
+        Reserve a Table
+      </button>
+
+<button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden text-royal-gold focus:outline-none flex items-center justify-center p-2">
+    <span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+
+</div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-charcoal/95 backdrop-blur-md fixed top-[72px] left-0 w-full flex flex-col items-center py-8 gap-6 border-t border-royal-gold/20 shadow-xl z-40 h-[calc(100vh-72px)] overflow-y-auto">
+    <a href="index.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Home</a>
+    <a href="menu.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Menu</a>
+    <a href="gallery.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Gallery</a>
+    <a href="private-dining.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Dining</a>
+    <a href="catering.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Catering</a>
+    <a href="our-story.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Our Story</a>
+    <a href="#" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Contact</a>
+    <button class="bg-royal-gold text-charcoal px-8 py-3 mt-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95 w-10/12 max-w-sm rounded-sm">
+        Reserve a Table
+    </button>
+</div>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-[0.4] scale-105" data-alt="A grand cinematic view of RR Durbar's private dining hall, showcasing intricate golden wall carvings, a massive circular ornate ceiling medallion, and plush velvet seating under soft amber ambient lighting. The atmosphere is exceptionally luxurious, quiet, and fit for royalty, capturing the essence of heritage fine dining with deep maroon and gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkXqPyquWDtnlTDsVDDmdnP922ZbGVCTrKGqLUkjQLA6MK-D1O0ubDRGr5qM-GZjfYKRXqLtzgU61O3BPjbq4ZiADKzze0N_MpuYzdgYUPRO8gKlEigHYpt0rdodou2XIj_qkSG8wQhlr8_ZMMAuwP8VHhkbbXBg_hnMBtSj0OWbrP69JTBl2LP9m-C5E4I9jlf3Q3C-l0uZnjlEl4ZgknPg7yXPKIAwMj_Omg17vQ2agho1pdG1A0"/>
+</div>
+<div class="relative z-10 text-center px-margin-mobile md:px-0 max-w-3xl">
+<h1 class="font-display-lg text-display-lg text-royal-gold mb-unit-4 opacity-0 translate-y-10 transition-all duration-1000 ease-out animate-[fadeUp_1s_forwards]">
+          The Durbar Experience
+        </h1>
+<p class="font-body-lg text-body-lg text-ivory/80 mb-unit-6 opacity-0 transition-all duration-1000 delay-300 ease-out animate-[fadeUp_1s_forwards]">
+          Where heritage meets the height of privacy. Reserve your space within the royal court for moments that demand nothing less than perfection.
+        </p>
+<div class="flex justify-center gap-gutter opacity-0 transition-all duration-1000 delay-500 ease-out animate-[fadeUp_1s_forwards]">
+<a class="bg-royal-gold text-charcoal px-unit-5 py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:brightness-110 transition-all" href="#booking">Enquire Now</a>
+<a class="border border-ivory text-ivory px-unit-5 py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:bg-ivory hover:text-charcoal transition-all" href="#gallery">View Gallery</a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-royal-gold text-4xl">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- Venue Details & Capacities -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-section-gap items-center">
+<div class="space-y-unit-4">
+<span class="text-royal-gold font-label-lg text-label-lg uppercase tracking-[0.3em]">Exclusivity</span>
+<h2 class="font-display-md text-display-md text-ivory">Grand Spaces for Timeless Gatherings</h2>
+<p class="text-ivory/60 leading-relaxed">
+            From intimate corporate strategy sessions to opulent wedding banquets, our halls are designed to scale with your ambition. Each space reflects the 'Durbar' philosophy—a place of power, beauty, and impeccable hospitality.
+          </p>
+<div class="grid grid-cols-2 gap-gutter pt-unit-4">
+<div class="glass-card p-unit-3 rounded-lg border-l-4 border-l-royal-gold">
+<div class="text-royal-gold font-display-md text-display-md">200</div>
+<div class="font-label-sm text-label-sm uppercase text-ivory/40">Max Capacity</div>
+</div>
+<div class="glass-card p-unit-3 rounded-lg border-l-4 border-l-royal-gold">
+<div class="text-royal-gold font-display-md text-display-md">4</div>
+<div class="font-label-sm text-label-sm uppercase text-ivory/40">Private Suites</div>
+</div>
+</div>
+</div>
+<div class="relative grid grid-cols-2 gap-4">
+<div class="col-span-2 h-80 overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform duration-700" data-alt="A wide lens photograph of the main private banquet hall at RR Durbar, showing a long table set for fifty guests with crystal glassware, gold-rimmed china, and fresh white floral centerpieces. The lighting is warm and golden, emphasizing the high-end cinematic atmosphere and the dark wood flooring." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9V1qp-FQAm_qbhlelKbbjMMD6qH4wVHftlk7Rj6zTQPotFCc3Obbeb6ay3KY-Hr2Nx3Su08b7HQpiQKKsIE1QNpeG_vFExagkRLemfStGd-0rDe6jifptQSqSUDFxy7TiTqibyhOke3V132n3S0bU11k5DgcYCQPyP51puWdr2yRUrlpp02mFpi8KrXOPrUoqA1SYnAAmPos3p1Jw3noY9PDTK9LnnpaR3cSC_JsCItObr1wfSfh2"/>
+</div>
+<div class="h-48 overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform duration-700" data-alt="A close-up shot of a private dining suite for eight, featuring deep maroon velvet armchairs and a circular dark oak table. On the wall, a traditional golden shield and sword display pay homage to royal heritage. The mood is intimate and prestigious." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUCSnnj6-GKoqGE6IX9aqSRBWDo3KZS1IdPzzbK4li4IpeYNKMnk7-j3bS_ke__tDZm9Pq9013sThxsZaEczUwHobefNi5YehZSgt3RGyHhWs-43pdLbQrZ7GS-CKn8VxyvHKgBd8HqwtBHsH4ggG3aKUfu5M9rY7JJFULFYIr0ztTnJ5eXj9iafmuh-nzvKRW0nOVL8a8M9g0GzFgYMHlhWs9a1qVpPvq4NLXSlHtLXEu1NvSxAbB"/>
+</div>
+<div class="h-48 overflow-hidden rounded-xl bg-deep-maroon flex items-center justify-center p-unit-3">
+<div class="text-center">
+<span class="material-symbols-outlined text-royal-gold text-4xl mb-2">verified_user</span>
+<p class="font-label-sm text-label-sm uppercase text-royal-gold">Bespoke Privacy</p>
+<p class="text-[10px] text-ivory/40 mt-1">Soundproof partitions for absolute confidentiality.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services & Menu Showcase (Asymmetric Bento) -->
+<section class="bg-surface-container-lowest py-section-gap overflow-hidden">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-unit-8">
+<h2 class="font-display-md text-display-md text-royal-gold">Elevated Craftsmanship</h2>
+<div class="w-24 h-0.5 bg-royal-gold mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1: Butler Service -->
+<div class="md:col-span-1 group relative h-[350px] md:h-[500px] rounded-xl overflow-hidden shadow-2xl">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A professional butler in a formal charcoal tuxedo with gold trim, pouring a vintage wine into a delicate glass. The setting is a dim, high-end restaurant with warm bokeh lights in the background. The style is cinematic and focused on the art of service." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiSPXz5Tp-jOgqxm-50CLIna0W4gW3iKaHo-eIek4NRVhWCqKNLqf2lnbMMmnjxcO2ZPPYBlKNLmYE1hMoCxAsInr_SLtrcxFL0Qe3L-j0HLcP5PM7cwdHgpvUttwou3uDuvnb8Xyoc4OtfFm1_3O6oCz6U82j75v_C-J5AhOIxNk8g9GcGTKoMloNAOf6HeGOQBKeK7m4Hr-XtADBlaZoJrhWG_fFSxYYmttLIVucQMTO6aM1XgWI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 p-unit-4">
+<h3 class="font-title-lg text-title-lg text-royal-gold mb-2">Personal Butler Service</h3>
+<p class="text-ivory/70 font-body-md text-sm">Dedicated staff committed to anticipating every need with royal precision.</p>
+</div>
+</div>
+<!-- Card 2: Signature Menu -->
+<div class="md:col-span-2 group relative h-[350px] md:h-[500px] rounded-xl overflow-hidden shadow-2xl">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A top-down artistic food photograph of a private dining signature dish: Saffron-infused lamb shank served on a heritage brass plate, garnished with edible gold leaf and micro-greens. The colors are vibrant against a dark stone background, conveying ultra-luxury fine dining." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGaYIBLz2IlDdyTCZBnlN4gRNIVR-YUJBKN9XpMRBRP8qPaJsFQ8DnW1dGii9h7crgoWD_nKnfmYC_x8uvnqdLSPSfA8mReGejs7h9ZhY79CcMPFECKAfTlEJRLcAHeFmf20Sx6FiEES-zO25MgKUh9BMPgrsIu3v4Lbd7bIrOVzVL-z5Wv73doTrcFtRyMQ3LjJYBeIXDsDO42pCe7D9oM0QtvbV5UI0-PVbnMKZ4T2Q-TDukohWh"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-unit-4 md:p-unit-6 max-w-lg">
+<span class="text-royal-gold font-label-sm uppercase tracking-widest mb-2 block">Menu Exclusive</span>
+<h3 class="font-display-md text-display-md text-ivory mb-2">The Sovereign’s Feast</h3>
+<p class="text-ivory/70 font-body-lg mb-unit-3">Customized tasting menus designed by our Executive Chef to tell the story of your celebration.</p>
+<button class="border border-royal-gold text-royal-gold px-unit-3 py-unit-1 font-label-lg hover:bg-royal-gold hover:text-charcoal transition-all uppercase">Explore Menus</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Enquiry Form -->
+<section class="py-section-gap relative" id="booking">
+<div class="absolute top-0 left-0 w-full h-full pointer-events-none overflow-hidden opacity-10">
+
+</div>
+<div class="px-margin-desktop max-w-container-max mx-auto relative z-10">
+<div class="bg-deep-maroon/90 backdrop-blur-xl border border-royal-gold/20 p-unit-6 md:p-section-gap/2 rounded-none glow-shadow">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<div class="lg:col-span-1">
+<h2 class="font-display-md text-display-md text-royal-gold mb-unit-3">Secure Your Legacy</h2>
+<p class="text-ivory/60 mb-unit-4">Our events team will respond within 24 hours to craft your bespoke experience.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-ivory/80">
+<span class="material-symbols-outlined text-royal-gold">call</span>
+<span>+1 (555) 888-DURBAR</span>
+</div>
+<div class="flex items-center gap-3 text-ivory/80">
+<span class="material-symbols-outlined text-royal-gold">mail</span>
+<span>royal@rrdurbar.com</span>
+</div>
+</div>
+</div>
+<form class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-unit-4">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase text-royal-gold opacity-60">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b border-ivory/40 focus:ring-0 focus:border-royal-gold transition-colors p-unit-1 text-ivory" placeholder="Your Highness' Name" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase text-royal-gold opacity-60">Event Date</label>
+<input class="w-full bg-transparent border-0 border-b border-ivory/40 focus:ring-0 focus:border-royal-gold transition-colors p-unit-1 text-ivory" type="date"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase text-royal-gold opacity-60">Guest Count</label>
+<select class="w-full bg-transparent border-0 border-b border-ivory/40 focus:ring-0 focus:border-royal-gold transition-colors p-unit-1 text-ivory">
+<option class="bg-charcoal">Intimate (Up to 10)</option>
+<option class="bg-charcoal">Boutique (10-40)</option>
+<option class="bg-charcoal">Grand (40-100)</option>
+<option class="bg-charcoal">Royal (100-200)</option>
+</select>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm uppercase text-royal-gold opacity-60">Nature of Occasion</label>
+<input class="w-full bg-transparent border-0 border-b border-ivory/40 focus:ring-0 focus:border-royal-gold transition-colors p-unit-1 text-ivory" placeholder="e.g. Anniversary, Corporate Gala" type="text"/>
+</div>
+<div class="md:col-span-2 space-y-1">
+<label class="font-label-sm text-label-sm uppercase text-royal-gold opacity-60">Bespoke Requests</label>
+<textarea class="w-full bg-transparent border-0 border-b border-ivory/40 focus:ring-0 focus:border-royal-gold transition-colors p-unit-1 text-ivory" placeholder="Floral preferences, dietary requirements, or specific music..." rows="3"></textarea>
+</div>
+<div class="md:col-span-2 pt-unit-4">
+<button class="w-full bg-royal-gold text-charcoal py-unit-3 font-label-lg text-label-lg uppercase tracking-widest hover:brightness-110 active:scale-[0.98] transition-all" type="submit">
+                  Submit Reservation Request
+                </button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="bg-surface-container py-section-gap">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-center text-ivory mb-unit-8">Words from the Court</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="bg-charcoal p-unit-6 rounded-none relative">
+<span class="material-symbols-outlined text-royal-gold/20 text-6xl absolute top-4 right-4">format_quote</span>
+<p class="font-body-lg text-ivory/80 italic mb-unit-4 relative z-10">
+              "The level of detail in the private suite was staggering. From the personalized menus to the seamless butler service, RR Durbar truly understands what it means to host. Our annual gala felt like a royal audience."
+            </p>
+<div class="font-label-lg text-royal-gold">— ARTHUR V. | CEO, LUXE VENTURES</div>
+</div>
+<div class="bg-charcoal p-unit-6 rounded-none relative">
+<span class="material-symbols-outlined text-royal-gold/20 text-6xl absolute top-4 right-4">format_quote</span>
+<p class="font-body-lg text-ivory/80 italic mb-unit-4 relative z-10">
+              "An atmosphere unlike any other. We hosted our 50th wedding anniversary here and the team treated us like the monarchs of the evening. The saffron lamb is a revelation."
+            </p>
+<div class="font-label-lg text-royal-gold">— ELEANOR &amp; JAMES R.</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Floating Action Button (FAB) - Suppression Logic Applied -->
+<!-- FAB is suppressed because this is a focused Details/Enquiry page. -->
+</main>
+<!-- Footer -->
+<footer class="bg-deep-maroon dark:bg-surface-container-lowest full-width py-section-gap border-t border-royal-gold/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-2">
+<div class="font-display-lg text-display-lg text-royal-gold mb-unit-4">RR DURBAR</div>
+<p class="text-ivory/60 max-w-sm mb-unit-4">Dedicated to the preservation of culinary heritage and the elevation of private hospitality. Every meal is a ceremony; every guest a sovereign.</p>
+<div class="flex gap-4">
+<a class="text-royal-gold hover:opacity-100 transition-opacity" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-royal-gold hover:opacity-100 transition-opacity" href="#"><span class="material-symbols-outlined">camera_enhance</span></a>
+<a class="text-royal-gold hover:opacity-100 transition-opacity" href="#"><span class="material-symbols-outlined">map</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg uppercase text-royal-gold mb-unit-3">Quick Links</h4>
+<ul class="space-y-2">
+<li><a class="text-ivory/60 font-label-sm text-label-sm uppercase hover:text-royal-gold transition-colors duration-200" href="#">Heritage</a></li>
+<li><a class="text-ivory/60 font-label-sm text-label-sm uppercase hover:text-royal-gold transition-colors duration-200" href="our-story.html">Our Story</a></li>
+<li><a class="text-royal-gold font-bold font-label-sm text-label-sm uppercase" href="#">Private Dining</a></li>
+<li><a class="text-ivory/60 font-label-sm text-label-sm uppercase hover:text-royal-gold transition-colors duration-200" href="#">Events</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg uppercase text-royal-gold mb-unit-3">Contact</h4>
+<ul class="space-y-2">
+<li><a class="text-ivory/60 font-label-sm text-label-sm uppercase hover:text-royal-gold transition-colors duration-200" href="#">Careers</a></li>
+<li><a class="text-ivory/60 font-label-sm text-label-sm uppercase hover:text-royal-gold transition-colors duration-200" href="#">Privacy Policy</a></li>
+<li class="pt-unit-2">
+<span class="block text-ivory/40 text-[10px] uppercase">Address</span>
+<span class="text-ivory/60 text-sm">12 Royal Court Plaza, Heritage District</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="px-margin-desktop max-w-container-max mx-auto mt-section-gap/2 pt-unit-4 border-t border-royal-gold/10">
+<p class="text-ivory/40 font-label-sm text-label-sm text-center">© 2024 RR DURBAR. AN ARBITER OF TASTE.</p>
+</div>
+</footer>
+<style>
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+<script>
+    // Intersection Observer for scroll animations
+    const observerOptions = {
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('animate-[fadeUp_1s_forwards]');
+          entry.target.style.opacity = "1";
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('h2, p, .glass-card, form').forEach(el => {
+      el.style.opacity = "0";
+      observer.observe(el);
+    });
+  </script>
+</body></html>

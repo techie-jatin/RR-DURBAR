@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Catering | RR DURBAR - Royal Fine Dining</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<style>
+        body {
+            background-color: #131313;
+            color: #e4e2e1;
+            overflow-x: hidden;
+        }
+        .cinematic-shadow {
+            box-shadow: 0 4px 24px rgba(212, 175, 55, 0.15);
+        }
+        .glass-panel {
+            background: rgba(74, 14, 14, 0.1);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        .dotted-connector {
+            border-bottom: 1px dotted #D4AF37;
+            flex-grow: 1;
+            margin: 0 12px;
+            opacity: 0.4;
+        }
+    </style>
+    <link href="output.css" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body class="font-body-md">
+<!-- Navigation -->
+<nav class="bg-charcoal/80 backdrop-blur-md dark:bg-charcoal/80 docked full-width top-0 sticky z-50 shadow-[0_4px_24px_rgba(212,175,55,0.15)]">
+<div class="flex justify-between items-center px-margin-desktop py-unit-2 w-full max-w-container-max mx-auto">
+<div class="font-display-md text-display-md text-royal-gold tracking-tighter">RR DURBAR</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-royal-gold border-b border-royal-gold pb-1 hover:opacity-100 transition-all duration-300" href="index.html">Home</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="menu.html">Menu</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="private-dining.html">Dining</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="catering.html">Catering</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="hidden md:block bg-royal-gold text-charcoal px-gutter py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95">
+        Reserve a Table
+      </button>
+
+<button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden text-royal-gold focus:outline-none flex items-center justify-center p-2">
+    <span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+
+</div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-charcoal/95 backdrop-blur-md fixed top-[72px] left-0 w-full flex flex-col items-center py-8 gap-6 border-t border-royal-gold/20 shadow-xl z-40 h-[calc(100vh-72px)] overflow-y-auto">
+    <a href="index.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Home</a>
+    <a href="menu.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Menu</a>
+    <a href="gallery.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Gallery</a>
+    <a href="private-dining.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Dining</a>
+    <a href="catering.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Catering</a>
+    <a href="our-story.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Our Story</a>
+    <a href="#" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Contact</a>
+    <button class="bg-royal-gold text-charcoal px-8 py-3 mt-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95 w-10/12 max-w-sm rounded-sm">
+        Reserve a Table
+    </button>
+</div>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[80vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center scale-105" data-alt="A sprawling, lavishly decorated royal banquet hall at night, illuminated by hundreds of golden candles and ornate crystal chandeliers. Long tables are draped in deep maroon velvet and adorned with gold silverware, exotic flower arrangements, and crystal glassware. The atmosphere is cinematically lit with deep shadows and golden glows, evoking a sense of ancient heritage and modern luxury." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCiwlwiSzUFtTqt3qhQtLHpPb3Onoo6gkMeIqdm5Bj7S3h_BSdjx2Lfetctt2KG2TV1fB1MZtHe5GSDiqlhKe2NItPvPu272sr0yACAAucC1Wj6I6PTgSm1iBqi8tdY6JRtcSKHgp2awLFnI-DqlicQgwiW1xiTWm_38EwO6zDm_9QcnJ_iVp5Xku1yo9jw6wtQwzCdnjnHWw5Y7imBGA4gjkUqQ35VcEuiviRrlK-rmq_nvqrs-zsS')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl">
+<span class="text-royal-gold font-label-lg tracking-[0.3em] uppercase block mb-4">Crafting Legacies</span>
+<h1 class="font-display-lg text-display-lg text-ivory mb-6 leading-tight">Royal Catering for Your Special Moments</h1>
+<p class="font-body-lg text-body-lg text-ivory/80 mb-10 max-w-lg">From intimate ancestral gatherings to grand corporate celebrations, we bring the majestic flavors of the Durbar to your chosen sanctuary.</p>
+<div class="flex gap-4">
+<a class="bg-royal-gold text-charcoal px-8 py-4 font-label-lg uppercase tracking-widest hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] transition-all" href="#enquiry">Enquire Now</a>
+<a class="border border-ivory/40 text-ivory px-8 py-4 font-label-lg uppercase tracking-widest hover:bg-ivory hover:text-charcoal transition-all" href="#services">Explore Services</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Badges -->
+<section class="bg-surface-container-low py-12 border-y border-royal-gold/10">
+<div class="max-w-container-max mx-auto px-margin-desktop flex flex-wrap justify-between items-center opacity-60">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-royal-gold">verified_user</span>
+<span class="font-label-sm uppercase tracking-widest">ISO 22000 Certified</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-royal-gold">workspace_premium</span>
+<span class="font-label-sm uppercase tracking-widest">5-Star Culinary Team</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-royal-gold">eco</span>
+<span class="font-label-sm uppercase tracking-widest">Sustainably Sourced</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-royal-gold">history_edu</span>
+<span class="font-label-sm uppercase tracking-widest">Authentic Heritage Recipes</span>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto" id="services">
+<div class="text-center mb-20">
+<h2 class="font-display-md text-display-md text-ivory mb-4">Our Bespoke Services</h2>
+<div class="w-24 h-1 bg-royal-gold mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Wedding -->
+<div class="group relative aspect-[3/4] overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A close-up of a premium wedding catering setup, featuring gold-rimmed plates and ornate brass serving dishes. Traditional royal Indian appetizers are beautifully plated with edible gold leaf and micro-greens. The lighting is warm and romantic, highlighting the rich textures of the food and the elegant table setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDjW6k-AELBl5ypJoHVbYSEEtgU3XX8yBobrQ71K6Cm5-Fl3bJMdHwnNu-XRO8IYJoNm2jfmjpx0TuOIVWo33um4FeMWnC5lGrK9M1xKF7S3knipSOciy0Owg_Q7vJY2OrmoveZBtEgq2P6_ubzrf36PcrLbKtx9B3gWcllJ7qCJa9935l2SsP1tyUvo4Rfgu8pLFr_njs7CCKG_sWtYgEN4fEA0l07Bwx0EPennxidt_KtR2x-Oa-J')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-deep-maroon via-deep-maroon/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="font-headline-lg text-headline-lg text-royal-gold mb-2">Wedding</h3>
+<p class="font-body-md text-ivory/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500">Regal feasts for your once-in-a-lifetime celebration.</p>
+</div>
+</div>
+<!-- Corporate -->
+<div class="group relative aspect-[3/4] overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A professional corporate catering buffet in a sleek, modern glass-walled office space at sunset. High-end bento boxes and gourmet finger foods are arranged with geometric precision on dark slate platters. The atmosphere is sophisticated and efficient, blending luxury fine dining with professional corporate aesthetics." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAAfaNzIy3hZne3STN5_qPBfjsEDti1kgfves7OcLErr4Wo2W_c7X5cl_fF0bGqN4RTLtYJRHxLBhvf_XphQf-5_al8xBKcZEOsXDwBSicZhwQPDQzVmhks3-vrMb35FkjrTDZ6_iOQ_uFW3-WrDEWhKlEsXLE_7hMR5G3b5lLNyp4wjMHB1x5UJBwlb06N57GzOz3LWfJwacP1DwAI-g9sf7n-zSv6kNXYJHZsXD452iBdNJlbXNh_')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-deep-maroon via-deep-maroon/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="font-headline-lg text-headline-lg text-royal-gold mb-2">Corporate</h3>
+<p class="font-body-md text-ivory/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500">Impress your partners with an arbiter of taste.</p>
+</div>
+</div>
+<!-- Outdoor -->
+<div class="group relative aspect-[3/4] overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="An outdoor garden party catering setup at dusk. Live grilling stations with copper tandoors are set against a backdrop of twinkling fairy lights in ancient trees. Smoke rises artfully from the grills, illuminated by warm amber spotlights. The mood is atmospheric, rustic, yet deeply luxurious." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAhdNo1dE_TwkosA_kGDduOSeRoLYA2_ogynObHUX_WFv8cWgyN-7q_oXyz9sf8NM6kNl98Qu1GJzoWmIt3Z_V5wKbarch6ku1imiKpvuMWtm_816KxetFuzabCjWJ3DcNxzJCLYTZPhxuz0R2TJCjYKlBSGhfYDxPyRStUlevBqOLI45XhzuorqhXXpy7p1Y4ICZqBWpN0bqH6jg6Y2QYEq9vgyyWt62GO6gNC553KjiljCaNHd9EM')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-deep-maroon via-deep-maroon/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="font-headline-lg text-headline-lg text-royal-gold mb-2">Outdoor</h3>
+<p class="font-body-md text-ivory/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500">Open-air banquets with live royal kitchens.</p>
+</div>
+</div>
+<!-- Home -->
+<div class="group relative aspect-[3/4] overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="An intimate home dining table set for a private family gathering. A chef in a pristine white uniform is finishing a dish with a flourish of aromatic oils. The table is laden with traditional clay pots and brass bowls filled with rich, colorful curries and saffron rice. Warm, domestic glow meets fine-dining excellence." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA0UBVABz7txcxS5gbK7v3HbHBAmzsOMEmoLaEUWG39KOBR-1pTZyBBcfgE436Ghsj2kO4TZznDc2OM1sHdgtk4WCXiKKqgCYnnp1-eufY5xxX_v3WY9TO2g0uZmX_TwBn7gSjJyupEHehlkMFRyOq_M4-vHVuMlaImkm4vqATfXG-SLycC3z5YyTpU_zy0Qc4xlB1RSz6Wg291CieeuqdHCEsweVH1TRf28t91DqMaFdTtUBNzPBDk')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-deep-maroon via-deep-maroon/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="font-headline-lg text-headline-lg text-royal-gold mb-2">Home</h3>
+<p class="font-body-md text-ivory/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500">Intimate luxury brought to your doorstep.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Packages -->
+<section class="bg-surface-container py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-xl">
+<h2 class="font-display-md text-display-md text-ivory mb-4">Highlighted Packages</h2>
+<p class="font-body-lg text-ivory/60">Selected curations of our most celebrated dishes, designed for diverse palates and grand occasions.</p>
+</div>
+<a class="font-label-lg text-royal-gold uppercase tracking-widest border-b border-royal-gold/30 hover:border-royal-gold transition-all" href="#">Download Full Brochure</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Package 1 -->
+<div class="flex flex-col lg:flex-row glass-panel overflow-hidden group">
+<div class="lg:w-2/5 relative h-64 lg:h-auto overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLvM1nNlaWu3tneWip8mmU36cSbl3VMMk4pWQmpXrFoG1HqDoXss_w2_Bbmf8oShGq9H0gPBJSfOWKQrDtcV3OP8sSywTUpya2d1C66dND37wBFIqtpQn_sWvz8WInVNxIpQSFvZYgkVvsfIYPm5ie9NoB7d6FYJ4kaU-hY9L0s4fsQe_-v8awNesfhSEZWPcUecnUz9hTDFzK3NgzAZZ4P38ksVcFR5edmcJdzufPt2GylrmNxdn2oREsg"/>
+</div>
+<div class="lg:w-3/5 p-8 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-lg text-headline-lg text-royal-gold mb-4">The Emperor's Feast</h3>
+<ul class="space-y-4">
+<li class="flex items-center justify-between">
+<span class="font-body-md text-ivory">Zaffrani Biryani</span>
+<div class="dotted-connector"></div>
+<span class="font-body-md text-royal-gold">Chef's Choice</span>
+</li>
+<li class="flex items-center justify-between">
+<span class="font-body-md text-ivory">Galouti Kebab</span>
+<div class="dotted-connector"></div>
+<span class="font-body-md text-royal-gold">Signature</span>
+</li>
+<li class="flex items-center justify-between">
+<span class="font-body-md text-ivory">Shahi Tukda</span>
+<div class="dotted-connector"></div>
+<span class="font-body-md text-royal-gold">Desert</span>
+</li>
+</ul>
+</div>
+<p class="font-label-sm text-ivory/50 mt-8">SERVES MIN. 50 GUESTS • PREMIUM SERVICE INCLUDED</p>
+</div>
+</div>
+<!-- Package 2 -->
+<div class="flex flex-col lg:flex-row glass-panel overflow-hidden group">
+<div class="lg:w-2/5 relative h-64 lg:h-auto overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A stunning overhead shot of a premium seafood catering spread. Plump tiger prawns, grilled lobster tails, and delicate fish carpaccio are arranged on a bed of crushed ice and seaweed. The lighting is cool and fresh, with bright highlights on the glistening seafood, contrasted by the deep maroon table accents." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBA8BtwMfjgBOKNEEeXHUadd4kCVlK-gAKhqD68a-0Gfgr6rIzFx8dyWZySMVYWuc53tkdq1r6e7N2AlUQVRpQmkbVZ8gPyFZHJaD2Ww64QLy_cZyC40L9s1WvmGT2COJvYJg9w9FgBlUqY7t1yBmoGwWEZXbUpl0pFR7jmDxV2RMEcZC0FAs1yChob7lza6eFmCpdq6BbRNNgzaNQldL3xBnTDM0qrG9MSG2qmC6RS25qqnF_x84Ys')"></div>
+</div>
+<div class="lg:w-3/5 p-8 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-lg text-headline-lg text-royal-gold mb-4">Coastal Heritage</h3>
+<ul class="space-y-4">
+<li class="flex items-center justify-between">
+<span class="font-body-md text-ivory">Malabar Prawns</span>
+<div class="dotted-connector"></div>
+<span class="font-body-md text-royal-gold">Fresh</span>
+</li>
+<li class="flex items-center justify-between">
+<span class="font-body-md text-ivory">Appam &amp; Stew</span>
+<div class="dotted-connector"></div>
+<span class="font-body-md text-royal-gold">Traditional</span>
+</li>
+<li class="flex items-center justify-between">
+<span class="font-body-md text-ivory">Coconut Mousse</span>
+<div class="dotted-connector"></div>
+<span class="font-body-md text-royal-gold">Light</span>
+</li>
+</ul>
+</div>
+<p class="font-label-sm text-ivory/50 mt-8">SERVES MIN. 30 GUESTS • ARTISAN DISPLAY</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery & Success Stories -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center mb-24">
+<div class="lg:col-span-5">
+<span class="text-royal-gold font-label-lg tracking-[0.3em] uppercase block mb-4">The Legacy in Motion</span>
+<h2 class="font-display-md text-display-md text-ivory mb-6">Moments of Grandeur</h2>
+<p class="font-body-lg text-ivory/60 mb-8">We don't just serve food; we orchestrate experiences. Each event is a chapter in our storied history of hospitality.</p>
+<div class="space-y-8">
+<div class="p-6 border-l-2 border-royal-gold bg-surface-container-high">
+<p class="italic font-body-md text-ivory/90 mb-4">"The catering for our daughter's wedding was nothing short of divine. RR Durbar brought the royal court to our garden."</p>
+<span class="font-label-lg text-royal-gold">— MR. &amp; MRS. KAPOOR</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<div class="h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center hover:scale-105 transition-transform duration-500" data-alt="A candid, cinematic shot of a guest at a high-end catered event, dressed in elegant evening wear, being served a specialty drink. The background is blurred with golden bokeh, focusing on the refined interaction between the server and the guest." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCPZayMJEHwMA-iX2FiXzfd6eqxShrFQrEcCQoYrOTm3jNovfb4L7iUACTBH0yLwTfZhx6G9QH9h7p1r2awBoluLrbsc0fIMwuSX-BmVcf6ialccQU6Mv2eOqU98GGXZeH1JXbaWvnme-bqCqOyD1yOYfVugIeOVPXT0zft5aXFvSoiAoBTPfmCen9XVMV5GOeUEkn7eeogWCEz64uAe4thJiB-4AgPoQBttitf-fZa7-kjK2sW-fgC')"></div>
+</div>
+<div class="h-80 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center hover:scale-105 transition-transform duration-500" data-alt="A wide-angle interior shot of a corporate gala dinner. Round tables with tall floral centerpieces and gold chairs are perfectly aligned. The room is bathed in deep purple and amber stage lighting, creating a high-end, event-ready atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDzk01ucMhWZgLYrmePI4_5olbwMTBdpqQCoHQMG0C3bzbVBsGDjVTFC2h-LXDfyF4bEDSMdMR7ioelKpObdGlGMzHD_OHClA0A4ZuaauJF52NuioyNmkd3VMAiHt_I6qEPAzJ7VddsHlGBllJkxz74DWcrPtt6_B5TNrLfyi43D-hdDCOxx6Zkxv6FOYd-6xt74W5TSgN_W8vEA_MscnpaP71FZqx6ykJF5X8JX_KuxzxSDNpjKHJN')"></div>
+</div>
+</div>
+<div class="space-y-4 pt-8">
+<div class="h-80 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center hover:scale-105 transition-transform duration-500" data-alt="A focused shot of a chef's hands delicately placing a garnishing herb onto a tray of hors d'oeuvres. The precision and care are evident, with every piece looking identical and perfect. The lighting is crisp and professional." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAa0K167VMFMIxBlfZCmpkATYFnAeOaMXkZkl2_zK9IJiKhXnsjwJBwy9AoU29Jk0IWUXWc2NcR_l1It6jLZvM7BSvTIzeiyzmzOrCfYlDnXcLUtTU21m4fufxPZBi7NrK7SY-GQ83QMIC4oipzBzahBN1epwfLHYtZQdORI52yAT3LkXVovyL5RH02upbqT02Nx_eE-n6sNYCmHrChUy0HPudjljzGEIR6hJmO9xCKoiUuatjH4c8l')"></div>
+</div>
+<div class="h-64 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center hover:scale-105 transition-transform duration-500" data-alt="A joyful family group laughing around a beautifully catered dinner table in a private home. The focus is on the warmth of the moment, with the premium food acting as the centerpiece of their connection." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAqK-6l35vhE_MlK6iSLhqvZgzNx3tXhGf6IMtHPrSSj7HCK3VWPNSKWcYnquEqa2PcOLCYGowvI-4fOOQ9DkNtx46cGoQG1z6jyNTqs-nclCNNgeReJqw2qXJCU9Fx8EOXoXsn4g2aV10bvyCm6I8XE-EUNo2CKM1ITK9bifNtkRAbk1zGoNIEABSSP-6-Q-2rAe8fK3YVQM35RKA6ljkDehvFKTMkIBc4vrIjUND5wbc1uwVNstZ8')"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Enquiry Form Section -->
+<section class="bg-deep-maroon py-section-gap relative" id="enquiry">
+<div class="absolute inset-0 opacity-10 pointer-events-none overflow-hidden">
+
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10">
+<div class="max-w-4xl mx-auto glass-panel p-10 md:p-16">
+<div class="text-center mb-12">
+<h2 class="font-display-md text-display-md text-royal-gold mb-4">Request a Proposal</h2>
+<p class="font-body-lg text-ivory/70">Tell us about your event, and our concierge will craft a bespoke experience for you.</p>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8">
+<div class="space-y-1">
+<label class="font-label-sm text-ivory/50 uppercase tracking-widest block">Your Name</label>
+<input class="w-full bg-transparent border-0 border-b border-ivory/20 focus:border-royal-gold focus:ring-0 py-3 text-ivory placeholder-ivory/20 transition-all" placeholder="Enter your full name" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-ivory/50 uppercase tracking-widest block">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b border-ivory/20 focus:border-royal-gold focus:ring-0 py-3 text-ivory placeholder-ivory/20 transition-all" placeholder="Enter your email" type="email"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-ivory/50 uppercase tracking-widest block">Event Type</label>
+<select class="w-full bg-transparent border-0 border-b border-ivory/20 focus:border-royal-gold focus:ring-0 py-3 text-ivory appearance-none transition-all">
+<option class="bg-deep-maroon">Wedding Reception</option>
+<option class="bg-deep-maroon">Corporate Gala</option>
+<option class="bg-deep-maroon">Private Home Dining</option>
+<option class="bg-deep-maroon">Outdoor Event</option>
+</select>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-ivory/50 uppercase tracking-widest block">Estimated Guests</label>
+<input class="w-full bg-transparent border-0 border-b border-ivory/20 focus:border-royal-gold focus:ring-0 py-3 text-ivory placeholder-ivory/20 transition-all" placeholder="e.g. 150" type="number"/>
+</div>
+<div class="md:col-span-2 space-y-1">
+<label class="font-label-sm text-ivory/50 uppercase tracking-widest block">Event Details &amp; Requests</label>
+<textarea class="w-full bg-transparent border-0 border-b border-ivory/20 focus:border-royal-gold focus:ring-0 py-3 text-ivory placeholder-ivory/20 transition-all" placeholder="Tell us more about your vision..." rows="4"></textarea>
+</div>
+<div class="md:col-span-2 text-center pt-8">
+<button class="bg-royal-gold text-charcoal px-12 py-4 font-label-lg uppercase tracking-[0.2em] hover:brightness-110 shadow-xl transition-all" type="submit">Send Inquiry</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-deep-maroon dark:bg-surface-container-lowest full-width py-section-gap border-t border-royal-gold/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-display-lg text-display-lg text-royal-gold mb-unit-4">RR DURBAR</div>
+<p class="font-body-md text-ivory/60 mb-6">An arbiter of taste and cultural legacy. Experience the true essence of royal hospitality.</p>
+</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-royal-gold mb-6">Navigation</h4>
+<ul class="space-y-3">
+<li><a class="font-label-sm text-ivory/60 uppercase hover:text-royal-gold transition-colors" href="#">Heritage</a></li>
+<li><a class="font-label-sm text-ivory/60 uppercase hover:text-royal-gold transition-colors" href="our-story.html">Our Story</a></li>
+<li><a class="font-label-sm text-ivory/60 uppercase hover:text-royal-gold transition-colors" href="#">Private Dining</a></li>
+<li><a class="font-label-sm text-ivory/60 uppercase hover:text-royal-gold transition-colors" href="#">Events</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-royal-gold mb-6">Information</h4>
+<ul class="space-y-3">
+<li><a class="font-label-sm text-ivory/60 uppercase hover:text-royal-gold transition-colors" href="#">Careers</a></li>
+<li><a class="font-label-sm text-ivory/60 uppercase hover:text-royal-gold transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="font-label-sm text-ivory/60 uppercase hover:text-royal-gold transition-colors" href="#">Accessibility</a></li>
+<li><a class="font-label-sm text-ivory/60 uppercase hover:text-royal-gold transition-colors" href="#">Sitemap</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-royal-gold mb-6">Connect</h4>
+<div class="flex gap-4 mb-6">
+<a class="w-10 h-10 rounded-full border border-royal-gold/20 flex items-center justify-center text-royal-gold hover:bg-royal-gold hover:text-charcoal transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-royal-gold/20 flex items-center justify-center text-royal-gold hover:bg-royal-gold hover:text-charcoal transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-royal-gold/20 flex items-center justify-center text-royal-gold hover:bg-royal-gold hover:text-charcoal transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">alternate_email</span>
+</a>
+</div>
+<p class="font-label-sm text-ivory/40 uppercase">© 2024 RR DURBAR. AN ARBITER OF TASTE.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add subtle parallax to hero
+        window.addEventListener('scroll', () => {
+            const scroll = window.pageYOffset;
+            const heroImage = document.querySelector('section div div[data-alt]');
+            if(heroImage) {
+                heroImage.style.transform = `translateY(${scroll * 0.4}px) scale(1.05)`;
+            }
+        });
+    </script>
+</body></html>

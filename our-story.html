@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Story | RR DURBAR</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+    }
+    .parallax-bg {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(to right, #D4AF37, #F5E09F, #D4AF37);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #131313;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #D4AF37;
+    }
+  </style>
+
+    <link href="output.css" rel="stylesheet">
+    <link rel="icon" href="data:,">
+</head>
+<body class="bg-background text-on-background selection:bg-royal-gold/30 custom-scrollbar">
+<!-- Navigation -->
+<nav class="bg-charcoal/80 backdrop-blur-md dark:bg-charcoal/80 docked full-width top-0 sticky z-50 shadow-[0_4px_24px_rgba(212,175,55,0.15)]">
+<div class="flex justify-between items-center px-margin-desktop py-unit-2 w-full max-w-container-max mx-auto">
+<div class="font-display-md text-display-md text-royal-gold tracking-tighter">RR DURBAR</div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-royal-gold border-b border-royal-gold pb-1 hover:opacity-100 transition-all duration-300" href="index.html">Home</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="menu.html">Menu</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="gallery.html">Gallery</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="private-dining.html">Dining</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="catering.html">Catering</a>
+<a class="font-label-lg text-label-lg uppercase tracking-widest text-ivory opacity-80 hover:text-royal-gold hover:opacity-100 transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="hidden md:block bg-royal-gold text-charcoal px-gutter py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95">
+        Reserve a Table
+      </button>
+
+<button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden text-royal-gold focus:outline-none flex items-center justify-center p-2">
+    <span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+
+</div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-charcoal/95 backdrop-blur-md fixed top-[72px] left-0 w-full flex flex-col items-center py-8 gap-6 border-t border-royal-gold/20 shadow-xl z-40 h-[calc(100vh-72px)] overflow-y-auto">
+    <a href="index.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Home</a>
+    <a href="menu.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Menu</a>
+    <a href="gallery.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Gallery</a>
+    <a href="private-dining.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Dining</a>
+    <a href="catering.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Catering</a>
+    <a href="our-story.html" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Our Story</a>
+    <a href="#" class="font-label-lg text-label-lg uppercase tracking-widest text-ivory hover:text-royal-gold transition-colors">Contact</a>
+    <button class="bg-royal-gold text-charcoal px-8 py-3 mt-4 font-label-lg text-label-lg uppercase tracking-widest hover:bg-secondary transition-all active:scale-95 w-10/12 max-w-sm rounded-sm">
+        Reserve a Table
+    </button>
+</div>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-charcoal/40 via-background/60 to-background z-10"></div>
+<img class="w-full h-full object-cover scale-110 animate-[pulse_10s_ease-in-out_infinite]" data-alt="A cinematic, high-contrast photograph of a grand Indian banquet hall interior, featuring ornate wooden pillars, intricate gold leaf detailing on the ceiling, and soft warm ambient lighting reflecting off polished marble floors. The atmosphere is regal and inviting, captured with a shallow depth of field in a luxury fine-dining aesthetic. Rich textures of deep maroon fabrics and royal gold accents dominate the palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNKJv05H64p2psBxSJiJnaN0NVZ7YlB3oH_Pq11NCGlSZcSYvQEswsLVBgdwJSus5G1-s8GeDlkOdKwmdH2xrlC_8eLGZbJVqbC3vyq_TI6fB2KBw6DHace-ux1SxmuhPBqAS54WUj9pcyxQ-baCcg__L5qTThIJ_muLzcfFciKK5PIiNCOX-8ZBDpQn7u19ngQs2UTZFVNAnGWGsd3-lJgQv7W4km_zlaJER-_Rtoa27EUzpY1EgG"/>
+</div>
+<div class="relative z-20 text-center px-margin-mobile">
+<h1 class="font-display-lg text-display-lg text-royal-gold mb-unit-2 drop-shadow-2xl">The Legend of Durbar</h1>
+<p class="font-body-lg text-body-lg text-ivory max-w-2xl mx-auto italic opacity-90">"Where every meal is a ceremony, and every guest is a king."</p>
+<div class="mt-unit-6 flex justify-center">
+<span class="w-px h-24 bg-gradient-to-b from-royal-gold to-transparent"></span>
+</div>
+</div>
+</section>
+<!-- Our Story Narrative Section -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-section-gap items-center">
+<div class="space-y-unit-4">
+<span class="font-label-lg text-label-lg text-royal-gold uppercase tracking-[0.3em]">Heritage &amp; Legacy</span>
+<h2 class="font-display-md text-display-md text-ivory">A Lineage of Pure Taste</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+          Founded on the principles of ancient culinary wisdom, RR DURBAR began as a humble kitchen with a singular vision: to preserve the authentic flavors of the royal Indian courts. Our recipes are not just instructions; they are family heirlooms passed down through three generations of master chefs.
+        </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+          The secret lies in our spice alchemy—hand-ground masalas, slow-cooked in traditional copper vessels, allowing each aroma to unfold with cinematic precision. At RR Durbar, we don't just serve food; we serve stories of a time when dining was the highest form of art.
+        </p>
+<div class="pt-unit-4">
+<div class="flex items-center gap-unit-2">
+<span class="w-12 h-px bg-royal-gold"></span>
+<span class="font-display-md text-display-md italic text-royal-gold">The Founder's Promise</span>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 border border-royal-gold/20 rounded-lg group-hover:border-royal-gold/40 transition-colors duration-500"></div>
+<img class="w-full aspect-[4/5] object-cover rounded-lg shadow-2xl relative z-10" data-alt="Close-up artistic shot of traditional Indian spices being hand-ground in a stone mortar and pestle. Fine dust of turmeric and chili powder rises in a shaft of golden sunlight. The scene is shot against a dark charcoal background, emphasizing the vibrant orange and red colors of the spices. Cinematic lighting, macro photography style with high detail on the textures of the stone and the spices." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn87iw3VjbdPF_KRWQzka1834gB_z_IZ9uYWl2CJRCSVQQIWZ8lN2tDXtAPJJ6qYDfK139-0QIGD34Ga7bIX6QtgekD_OL_oDy4PnfbrH54u-jrcDKIAf42_KjH7K4TbZRQU0wlvYpWC_xt3oqUqNYC4JT4kzcTW_s14ELPaJfg3s7gR8zcvpEED7dEanwmCOg-AWjSuIVG5FfmPbL3upcH4xO2pwarjtlswix4YYwG8ww2qrj-HaD"/>
+</div>
+</section>
+<!-- A Journey Through Taste (Interactive Timeline-ish Section) -->
+<section class="bg-surface-container-low py-section-gap border-y border-royal-gold/10 overflow-hidden">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-unit-8">
+<h2 class="font-display-md text-display-md gold-gradient-text uppercase">A Journey Through Taste</h2>
+<div class="h-px w-24 bg-royal-gold mx-auto mt-unit-2"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Era 1 -->
+<div class="bg-surface-container-high p-unit-6 border-l-2 border-royal-gold group hover:bg-deep-maroon transition-all duration-500">
+<span class="font-label-lg text-label-lg text-royal-gold block mb-unit-2">1980s</span>
+<h3 class="font-title-lg text-title-lg text-ivory mb-unit-3">The Sacred Hearth</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-unit-4">Our journey began in a small enclave, mastering the art of slow-charred kebabs over natural wood fires.</p>
+<img class="w-full h-48 object-cover rounded shadow-inner opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Nostalgic black and white photograph with sepia tones showing an old-fashioned Indian kitchen hearth. Traditional iron tandoor ovens glow with embers. Soft smoke curls into the air. The composition is artistic and minimalist, evoking a sense of history and tradition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxAo4i7e2Z0dtEsVSbH_FaLwpsV_cmVMNi5ZOc0DQb2l5CW3B7nmm4PJ0JiNPmAmeOib-mut7yjycVtYc8gewfTnoZ7gclEXijiIDMKgYglA-iWUjRUcoxva6e6grgXPHZjysUQSN-BK3Q45zCERjAU05JEXPZ-7TS9pxpOfUzQ943k2JopMlo5X5oPIh832OcyXGTJbtc7WaBW44oLoF0sMBctHAXfJTY-JMoIEmwA2FiPSYJFh-a"/>
+</div>
+<!-- Era 2 -->
+<div class="bg-surface-container-high p-unit-6 border-l-2 border-royal-gold group hover:bg-deep-maroon transition-all duration-500 md:mt-12">
+<span class="font-label-lg text-label-lg text-royal-gold block mb-unit-2">2005</span>
+<h3 class="font-title-lg text-title-lg text-ivory mb-unit-3">The Royal Expansion</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-unit-4">RR Durbar transformed into a multi-city icon, bringing the "Dine Like a King" philosophy to the urban connoisseur.</p>
+<img class="w-full h-48 object-cover rounded shadow-inner opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Wide shot of a luxury restaurant opening night. Well-dressed guests are seen in silhouette against a brightly lit, elegant entrance featuring the golden RR Durbar logo. The lighting is festive and sophisticated, with champagne colors and warm ambers." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWzmZ2PAoJ7VcsWjpJ9OyhlSoYqvMuKwD-QFrH7NP3DKN_lxy57B5GQWgadJ7WfImaBZEQdpy8ddss2a53-nLhuVto0GcZ0GnZfrbYfX8WNL2V5_Ap1ET6BmUdmNkWyIKpsSTbu8z_lzLnHYEc5f3PQQmbGMKlWNJZT9YM2lDG1UovbvKY0SdYpj1GcyzhgQ7n2Nmli1Juf8iNYTXUFmfEC3hfCrSeDk_HLJabKXQUlf7xmJkOk8n9"/>
+</div>
+<!-- Era 3 -->
+<div class="bg-surface-container-high p-unit-6 border-l-2 border-royal-gold group hover:bg-deep-maroon transition-all duration-500">
+<span class="font-label-lg text-label-lg text-royal-gold block mb-unit-2">Modern Era</span>
+<h3 class="font-title-lg text-title-lg text-ivory mb-unit-3">The Future of Heritage</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-unit-4">Today, we blend avant-garde presentation with the same timeless flavors, defining the new age of Indian fine-dining.</p>
+<img class="w-full h-48 object-cover rounded shadow-inner opacity-60 group-hover:opacity-100 transition-opacity" data-alt="Modern gourmet presentation of a classic Indian dish. A single piece of tandoori malai broccoli is perfectly plated with edible flowers and golden leaf accents on a minimalist black slate. The lighting is precise, studio-quality, highlighting the vibrant greens and creamy textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDGqfYgIq4Dl9XXhG7ia9b2cjJjj3ndKYFmtiat1_N5pvj7MHhcNykuZ4AOtAfy51AJ4Bh7VWRzq4-M6d15pJDuOaGOEYIDMceBbpbWEb68tfmD1eOtLmUA5w2Y77qNCeNwmwLbQ9RabzbtdZx_ccwfr_GZCW3jQFa_wHY5uNkSOElIwA4RN4upidvYzr-pPSLqhGTdRjWuedGNWOY2E2FyDDQbN2xvCmhU7t0Excbifx-tRf6R7Z1"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Outlets Section (The Map/Interactive List) -->
+<section class="py-section-gap bg-background">
+<div class="px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-section-gap">
+<div class="lg:col-span-2 space-y-unit-4">
+<span class="font-label-lg text-label-lg text-royal-gold uppercase tracking-widest">Our Presence</span>
+<h2 class="font-display-md text-display-md text-ivory">A Kingdom Across Regions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Each RR DURBAR outlet is designed with a unique character, mirroring the architectural heritage of its neighborhood while maintaining our signature royal grace.</p>
+<ul class="space-y-unit-3 mt-unit-8">
+<li class="group cursor-pointer flex items-center justify-between p-unit-3 border-b border-white/10 hover:border-royal-gold transition-colors">
+<div>
+<h4 class="font-title-lg text-title-lg text-ivory group-hover:text-royal-gold transition-colors">Moghalrajpuram</h4>
+<span class="text-label-sm text-label-sm text-on-surface-variant">The Flagship Court</span>
+</div>
+<span class="material-symbols-outlined text-royal-gold group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</li>
+<li class="group cursor-pointer flex items-center justify-between p-unit-3 border-b border-white/10 hover:border-royal-gold transition-colors">
+<div>
+<h4 class="font-title-lg text-title-lg text-ivory group-hover:text-royal-gold transition-colors">Patamata</h4>
+<span class="text-label-sm text-label-sm text-on-surface-variant">Modern Elegance</span>
+</div>
+<span class="material-symbols-outlined text-royal-gold group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</li>
+<li class="group cursor-pointer flex items-center justify-between p-unit-3 border-b border-white/10 hover:border-royal-gold transition-colors">
+<div>
+<h4 class="font-title-lg text-title-lg text-ivory group-hover:text-royal-gold transition-colors">Governorpet</h4>
+<span class="text-label-sm text-label-sm text-on-surface-variant">The Heritage Hub</span>
+</div>
+<span class="material-symbols-outlined text-royal-gold group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</li>
+<li class="group cursor-pointer flex items-center justify-between p-unit-3 border-b border-white/10 hover:border-royal-gold transition-colors">
+<div>
+<h4 class="font-title-lg text-title-lg text-ivory group-hover:text-royal-gold transition-colors">Benz Circle</h4>
+<span class="text-label-sm text-label-sm text-on-surface-variant">The Culinary Destination</span>
+</div>
+<span class="material-symbols-outlined text-royal-gold group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</li>
+<li class="group cursor-pointer flex items-center justify-between p-unit-3 border-b border-white/10 hover:border-royal-gold transition-colors">
+<div>
+<h4 class="font-title-lg text-title-lg text-ivory group-hover:text-royal-gold transition-colors">Suryaraopet</h4>
+<span class="text-label-sm text-label-sm text-on-surface-variant">Classic Charm</span>
+</div>
+<span class="material-symbols-outlined text-royal-gold group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</li>
+<li class="group cursor-pointer flex items-center justify-between p-unit-3 border-b border-white/10 hover:border-royal-gold transition-colors">
+<div>
+<h4 class="font-title-lg text-title-lg text-ivory group-hover:text-royal-gold transition-colors">Guntur</h4>
+<span class="text-label-sm text-label-sm text-on-surface-variant">Royal Outpost</span>
+</div>
+<span class="material-symbols-outlined text-royal-gold group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</li>
+</ul>
+</div>
+<div class="lg:col-span-3 relative h-[400px] md:h-[600px] bg-surface-container-high rounded-xl overflow-hidden shadow-2xl border border-royal-gold/10">
+<img class="w-full h-full object-cover grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-700" data-alt="A stylized, minimalist map illustration of a city with elegant gold lines marking streets against a charcoal background. Five royal crest icons in bright gold mark the locations of RR Durbar outlets. The map has a premium, dark-mode aesthetic with subtle glowing accents indicating the restaurant hotspots." data-location="Vijayawada" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-RmjYlFbK6qlpq5K0z_WYCT5SnAzo3iouQ9SxT4uv3f62Ghz5q5Y9gBcCCX9E3VwBRs20qO_dyVgLjsRfWVrPuFLAh4N38Eh0POdU1V1AOyCVp5cQv0ddsUFQofbH_1aKoCjdYJuSKlvM42Rbvb8f_LUdwFghCPYHSaaduWZsqTeonE2TlAxrT5wM22zEDKurUKd2UdSAMcvM1haTgl-D0srIG-8m0YnMphqljcdB_5h92MGyST8t"/>
+<!-- Mock Interaction Points -->
+<div class="absolute top-1/4 left-1/3 group">
+<div class="w-4 h-4 bg-royal-gold rounded-full animate-ping absolute"></div>
+<div class="w-4 h-4 bg-royal-gold rounded-full relative shadow-[0_0_15px_rgba(212,175,55,1)]"></div>
+<div class="absolute bottom-full mb-2 hidden group-hover:block bg-charcoal p-2 border border-royal-gold text-xs font-label-lg whitespace-nowrap">Moghalrajpuram</div>
+</div>
+<div class="absolute top-1/2 left-2/3 group">
+<div class="w-4 h-4 bg-royal-gold rounded-full relative shadow-[0_0_15px_rgba(212,175,55,1)]"></div>
+<div class="absolute bottom-full mb-2 hidden group-hover:block bg-charcoal p-2 border border-royal-gold text-xs font-label-lg whitespace-nowrap">Benz Circle</div>
+</div>
+<!-- Overlay Info -->
+<div class="absolute bottom-margin-mobile left-margin-mobile right-margin-mobile bg-charcoal/90 backdrop-blur-md p-unit-4 border border-royal-gold/20 flex justify-between items-center">
+<div>
+<p class="font-label-sm text-label-sm text-royal-gold">Currently Selected</p>
+<h4 class="font-title-lg text-title-lg text-ivory">Moghalrajpuram Main Court</h4>
+</div>
+<button class="border border-royal-gold text-royal-gold px-unit-3 py-unit-1 font-label-lg text-label-lg hover:bg-royal-gold hover:text-charcoal transition-all">Get Directions</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Culinary Excellence (Values) Section -->
+<section class="py-section-gap relative">
+
+<div class="px-margin-desktop max-w-container-max mx-auto relative z-10 grid grid-cols-1 md:grid-cols-4 gap-gutter text-center">
+<div class="space-y-unit-3">
+<span class="material-symbols-outlined text-royal-gold text-5xl">eco</span>
+<h4 class="font-title-lg text-title-lg text-ivory">Farm to Table</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Sourcing organic ingredients directly from regional growers.</p>
+</div>
+<div class="space-y-unit-3">
+<span class="material-symbols-outlined text-royal-gold text-5xl">fire_hydrant</span>
+<h4 class="font-title-lg text-title-lg text-ivory">Stone Cooking</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Reviving ancient cooking methods for unparalleled depth of flavor.</p>
+</div>
+<div class="space-y-unit-3">
+<span class="material-symbols-outlined text-royal-gold text-5xl">temple_hindu</span>
+<h4 class="font-title-lg text-title-lg text-ivory">Cultural Sanctity</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Respecting the spiritual connection between preparation and eating.</p>
+</div>
+<div class="space-y-unit-3">
+<span class="material-symbols-outlined text-royal-gold text-5xl">diversity_1</span>
+<h4 class="font-title-lg text-title-lg text-ivory">Family Honor</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Hospitality that treats every diner as a member of our royal family.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap px-margin-desktop text-center bg-deep-maroon">
+<h2 class="font-display-lg text-display-lg text-royal-gold mb-unit-4">Write Your Own Story with Us</h2>
+<p class="font-body-lg text-body-lg text-ivory max-w-xl mx-auto mb-unit-8 opacity-80">Book your table today and become part of our living culinary legacy.</p>
+<div class="flex flex-col md:flex-row gap-unit-3 justify-center">
+<button class="bg-royal-gold text-charcoal px-margin-desktop py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:scale-105 transition-transform shadow-[0_0_30px_rgba(212,175,55,0.3)]">Reserve Now</button>
+<button class="border border-ivory text-ivory px-margin-desktop py-unit-2 font-label-lg text-label-lg uppercase tracking-widest hover:bg-ivory hover:text-deep-maroon transition-all">Explore Menu</button>
+</div>
+</section>
+</main>
+<!-- Footer Navigation Shell -->
+<footer class="bg-deep-maroon dark:bg-surface-container-lowest full-width py-section-gap border-t border-royal-gold/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display-lg text-display-lg text-royal-gold mb-unit-4">RR DURBAR</div>
+<p class="font-body-md text-body-md text-ivory/60 italic">"AN ARBITER OF TASTE."</p>
+</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-royal-gold mb-unit-4">Cuisine</h4>
+<ul class="space-y-unit-2">
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Heritage</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-royal-gold font-bold" href="our-story.html">Our Story</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Private Dining</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Events</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-royal-gold mb-unit-4">Connect</h4>
+<ul class="space-y-unit-2">
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Careers</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Contact Us</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Franchise</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-lg text-headline-lg text-royal-gold mb-unit-4">Legal</h4>
+<ul class="space-y-unit-2">
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Privacy Policy</a></li>
+<li><a class="font-label-sm text-label-sm uppercase text-ivory/60 hover:text-royal-gold transition-colors duration-200" href="#">Terms of Use</a></li>
+</ul>
+</div>
+</div>
+<div class="mt-section-gap px-margin-desktop max-w-container-max mx-auto pt-unit-4 border-t border-royal-gold/10 text-center">
+<p class="font-label-sm text-label-sm uppercase text-ivory/40 tracking-widest">© 2024 RR DURBAR. AN ARBITER OF TASTE.</p>
+</div>
+</footer>
+<script>
+    // Smooth interaction for list items to "highlight" map locations
+    document.querySelectorAll('ul li').forEach(item => {
+      item.addEventListener('mouseenter', () => {
+        // This is a placeholder for actual map interaction logic
+        console.log('Hovering over: ' + item.querySelector('h4').textContent);
+      });
+    });
+
+    // Intersection observer for fade-in animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+          entry.target.classList.remove('opacity-0', 'translate-y-10');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('section > div').forEach(div => {
+      div.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+      observer.observe(div);
+    });
+  </script>
+</body></html>
